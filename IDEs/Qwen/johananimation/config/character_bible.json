@@ -1,0 +1,21 @@
+{
+  "character_id": "johan_liebert",
+  "identity_prompt": "Johan Liebert from Monster anime, blonde hair, calm piercing blue eyes, tailored dark suit and turtleneck, minimalist anime-noir aesthetic, clean studio lighting",
+  "negative_prompt": "text, watermark, signature, blurry, deformed, extra limbs, multiple people",
+  "locked_seed": 420691337,
+  "width": 768,
+  "height": 1024,
+  "backend_preference": "local_poses",
+  "pose_dir": "downloads/Johan Liebert Monster anime",
+  "pollinations_model": "flux",
+  "enhance": false,
+  "matting_method": "auto",
+  "chromakey_tolerance": 0.22,
+  "expression_presets": {
+    "neutral": "composed stoic expression, subtle gaze forward",
+    "analytical": "slightly narrowed eyes, calculating focused gaze, head tilted 5 degrees",
+    "intense": "sharp piercing glare, intense dramatic shadow across brow, determined expression",
+    "smirk": "subtle knowing half-smirk, confident calm posture",
+    "ominous": "cold shadowed gaze, chin slightly lowered, eerie stillness"
+  }
+}

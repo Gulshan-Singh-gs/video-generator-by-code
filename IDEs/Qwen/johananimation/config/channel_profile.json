@@ -1,0 +1,25 @@
+{
+  "channel_name": "",
+  "channel_handle": "@JohanLiebertsage",
+  "font_family": "Inter, 'Segoe UI', system-ui, -apple-system, sans-serif",
+  "mono_font_family": "'JetBrains Mono', 'Cascadia Code', Consolas, monospace",
+  "accent_hex": "#D4AF37",
+  "secondary_accent_hex": "#4A9EFF",
+  "text_hex": "#F4F4F6",
+  "muted_text_hex": "#8A8D98",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "safe_zone": {
+    "top_px": 140,
+    "bottom_px": 340,
+    "left_px": 72,
+    "right_px": 72
+  },
+  "caption_style": {
+    "words_per_line": 4,
+    "font_size_px": 64,
+    "active_scale": 1.08,
+    "inactive_opacity": 0.48
+  }
+}

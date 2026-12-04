@@ -1,0 +1,10 @@
+# Optional provider dependencies for the motion-graphics subsystem only.
+# These are NOT installed automatically and are NOT added to requirements.txt.
+# Install only after explicit approval, e.g.:
+#   .venv\Scripts\python.exe -m pip install -r motion_graphics\requirements-motion.txt
+#
+# The subsystem works fully offline without these (provider-offline mode).
+
+google-genai>=1.0.0
+openai>=1.30.0
+python-dotenv>=1.0.0

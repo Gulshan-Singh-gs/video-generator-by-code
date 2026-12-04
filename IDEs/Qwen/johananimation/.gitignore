@@ -1,0 +1,26 @@
+# Python & Virtual Environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Auth & Browser Profiles (NEVER commit session cookies)
+auth/
+
+# Generated Project Outputs & Heavy Media
+projects/*/final.mp4
+projects/*/render_bundle/
+projects/*/frames/
+projects/*/*.wav
+projects/*/*.png
+!projects/*/.gitkeep
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/

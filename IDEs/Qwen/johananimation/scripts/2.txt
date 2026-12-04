@@ -1,0 +1,423 @@
+# EPISODE 02 — NEVER PUT TOO MUCH TRUST IN FRIENDS, LEARN HOW TO USE ENEMIES
+
+## PROJECT DIRECTIVE
+
+Use the established **48 Laws of Power — Visual Production Bible** and Claude Drawing Skill.
+
+Create a complete, production-ready 40-second cinematic YouTube Short.
+
+**Format:** Vertical 9:16  
+**Runtime:** Exactly 00:40  
+**Visual identity:** European Intellectualism × Psychological Noir × Classical Art  
+**Episode:** 02
+
+### CENTRAL PSYCHOLOGICAL THEMES
+
+- Trust and betrayal.
+- Envy and familiarity.
+- Loyalty versus competence.
+- Hidden intentions.
+- The unpredictability of human relationships.
+- The strategic value of former adversaries.
+
+**Emotional progression:** Familiarity → Suspicion → Betrayal → Realization → Strategic Wisdom.
+
+---
+
+# 1. PERMANENT ART DIRECTION
+
+Maintain the established visual identity without redesigning it.
+
+**Color palette**
+- Obsidian black: #171615
+- Antique gold: #B59A69
+- Aged parchment: #D6C7A8
+- Dark walnut: #493B32
+- Muted bronze: #756047
+
+**Typography**
+- Cormorant Garamond.
+- Playfair Display.
+- Helvetica Neue or Inter.
+
+**Artistic references**
+- Renaissance and Baroque oil paintings.
+- Historical European aristocratic interiors.
+- Dark academia.
+- Psychological noir.
+- Antique manuscripts.
+- Analog cinematic photography.
+- Deep chiaroscuro lighting.
+
+Avoid modern corporate imagery, generic AI fantasy illustrations, neon, excessive motion graphics and cheap sepia filters.
+
+# 2. EXACT STORYBOARD, IMAGE PROMPTS AND AUDIO CUES
+
+Create seven individually generated visual assets.
+
+All image prompts must produce clean artwork without embedded text, watermarks, logos or captions.
+
+## SCENE 01 — THE HOOK
+
+**Timing:** 00:00–00:04  
+**Duration:** 4 seconds.
+
+**Narration:**
+
+"Sometimes, the person closest to you is the one you should question most."
+
+**Exact image-generation prompt:**
+
+A cinematic, historically authentic 17th-century European aristocratic dining room, two elegantly dressed noblemen seated opposite each other at a long dark walnut dining table, an intimate conversation appearing warm and friendly, one man illuminated by a small golden candle while the other remains partially concealed in deep shadow, antique silverware, crystal glasses, dark velvet curtains, subtle atmospheric smoke, psychologically unsettling composition, Renaissance oil painting aesthetics combined with analog cinematic photography, deep chiaroscuro, restrained antique gold highlights, obsidian black shadows, rich dark walnut textures, sophisticated European intellectual atmosphere, realistic historical clothing, exquisite fine-art composition, vertical 9:16, no text, no lettering, no watermark.
+
+**Composition:**
+- Foreground: Candle and silverware.
+- Middle ground: Two aristocrats.
+- Background: Dark architectural interior.
+- Leave upper-left negative space.
+
+**Animation:**
+- 00:00–00:01: Fade in from black.
+- 00:01–00:04: Slow 3% camera push-in.
+- Subtle candle flicker.
+
+**Audio cues:**
+- 00:00: Soft antique clock tick.
+- 00:00.5: Low atmospheric drone begins.
+- 00:01: Narration enters.
+- 00:03.5: Subtle low-frequency tension swell.
+- No percussion.
+
+**On-screen typography:**
+
+POWER IS RARELY WHAT IT APPEARS.
+
+---
+
+## SCENE 02 — THE ILLUSION OF FAMILIARITY
+
+**Timing:** 00:04–00:09  
+**Duration:** 5 seconds.
+
+**Narration:**
+
+"Friendship can blind you. Familiarity makes you overlook things that an outsider would immediately notice."
+
+**Exact image-generation prompt:**
+
+A sophisticated 17th-century European oil painting depicting two aristocratic male friends engaged in an apparently sincere private conversation inside an extravagant historical library, one man leaning forward with an affectionate expression while the other listens calmly, towering mahogany bookshelves, antique leather-bound books, warm candlelight illuminating their faces, subtle contrast between the intimate foreground and an ominous shadowed background, classical European portraiture, psychologically rich facial expressions, museum-quality Baroque painting, restrained dark academia aesthetic, antique gold and walnut palette, deep cinematic shadows, realistic fabric textures, vertical 9:16 composition, no text, no watermark.
+
+**Composition:**
+- Foreground: Open antique book.
+- Middle ground: Two interacting figures.
+- Background: Towering library shelves.
+- Their faces must be clearly distinguishable.
+
+**Animation:**
+- 00:04–00:06: Gentle left-to-right camera movement.
+- 00:06–00:09: Gradual push-in toward the listening figure.
+- Subtle dust particles.
+
+**Audio cues:**
+- Continue atmospheric drone.
+- 00:04: Soft paper movement.
+- 00:06: Quiet piano note.
+- 00:08.5: Slight reduction in music before next scene.
+
+**On-screen typography:**
+
+FAMILIARITY CAN BLIND YOU.
+
+---
+
+## SCENE 03 — THE HIDDEN EMOTION
+
+**Timing:** 00:09–00:14  
+**Duration:** 5 seconds.
+
+**Narration:**
+
+"Because beneath affection, there can sometimes exist competition, jealousy and unspoken resentment."
+
+**Exact image-generation prompt:**
+
+A psychologically intense Baroque oil painting of an aristocratic European nobleman at a lavish royal gathering, surrounded by elegantly dressed guests, the central nobleman wearing an outwardly pleasant expression while his eyes reveal concealed resentment as another aristocrat receives admiration in the background, carefully constructed triangular composition, half of the central man's face illuminated by warm candlelight and half submerged in darkness, subtle visual tension, sophisticated 17th-century European clothing, historically authentic palace interior, exquisite facial detail, Rembrandt-inspired chiaroscuro, antique gold highlights, deep walnut and obsidian tones, museum-quality historical fine art, vertical 9:16, no text, no watermark.
+
+**Composition:**
+- Foreground: Shadowed profile.
+- Middle ground: Central nobleman's expression.
+- Background: Another noble receiving attention.
+- Focus on facial micro-expression.
+
+**Animation:**
+- 00:09–00:11: Slow push toward the face.
+- 00:11–00:14: Gradual shadow transition across the portrait.
+- Avoid artificial facial animation.
+
+**Audio cues:**
+- 00:09: Low cello note.
+- 00:10.5: Very subtle string tension.
+- 00:12: Brief musical pause.
+- 00:13.5: Transition impact, extremely restrained.
+
+**On-screen typography:**
+
+ENVY DOESN'T ALWAYS LOOK LIKE HATRED.
+
+---
+
+## SCENE 04 — THE LAW REVEAL
+
+**Timing:** 00:14–00:20  
+**Duration:** 6 seconds.
+
+**Narration:**
+
+"Law Number Two: Never Put Too Much Trust in Friends, Learn How to Use Enemies."
+
+**Exact image-generation prompt:**
+
+An exquisitely detailed antique European philosophical manuscript lying open on a dark walnut writing desk, aged parchment with delicate natural paper fibers, elegant blank central writing space, antique golden wax seal, ornate fountain pen and subtle ink stains, warm candlelight illuminating the parchment against a nearly black background, luxurious historical editorial composition, authentic 17th-century European archival atmosphere, Baroque still-life painting, controlled antique gold highlights, dark academia, dramatic chiaroscuro, sophisticated restrained composition, vertical 9:16, absolutely no writing, no letters, no numbers, no watermark.
+
+**Composition:**
+- Central parchment with large empty area for typography.
+- Gold wax seal in lower-right.
+- Pen positioned diagonally.
+- Dark negative space around parchment.
+
+**Animation:**
+- 00:14–00:15: Fade from previous scene.
+- 00:15–00:17: Slow camera push-in.
+- 00:17–00:20: Gold title fades in using editing software.
+
+**Audio cues:**
+- 00:14: Brief silence.
+- 00:15: Deep, soft orchestral swell.
+- 00:16: Pen scratching sound.
+- 00:17: Subtle metallic chime as title appears.
+- 00:19.5: Music settles.
+
+**On-screen typography:**
+
+LAW NO. 02
+
+NEVER PUT TOO MUCH TRUST IN FRIENDS,
+
+LEARN HOW TO USE ENEMIES.
+
+Use Cormorant Garamond, antique gold, carefully spaced lettering.
+
+---
+
+## SCENE 05 — THE STRATEGIC CONTRAST
+
+**Timing:** 00:20–00:27  
+**Duration:** 7 seconds.
+
+**Narration:**
+
+"An enemy who earns your trust may work harder to prove their loyalty than a friend who takes it for granted."
+
+**Exact image-generation prompt:**
+
+A masterfully composed Renaissance-inspired oil painting showing two aristocratic European men engaged in a tense but respectful chess match inside a grand historical chamber, one man appearing contemplative and composed, the other observing him carefully, antique chess pieces arranged between them, an ornate dark walnut chessboard dominating the foreground, dramatic architectural symmetry, restrained candlelight, deep shadows, complex psychological expressions, visual symbolism of rivalry, calculation and mutual respect, authentic 17th-century aristocratic clothing, classical Baroque art, rich antique gold accents, dark academia atmosphere, realistic painterly textures, vertical 9:16, no text, no watermark.
+
+**Composition:**
+- Foreground: Chessboard and pieces.
+- Middle ground: Two opposing figures.
+- Background: Grand architectural chamber.
+- Both figures must have equal visual importance.
+
+**Animation:**
+- 00:20–00:22: Slow push toward chessboard.
+- 00:22–00:25: Subtle parallax separating foreground and background.
+- 00:25–00:27: Gentle lateral movement toward opposing player.
+
+Do not animate chess pieces independently or invent movements.
+
+**Audio cues:**
+- 00:20: Soft wooden chess-piece placement.
+- 00:21: Low cello and piano continue.
+- 00:23: Quiet clock ticking returns.
+- 00:25: Subtle musical rise.
+- 00:26.5: Short pause before application.
+
+**On-screen typography:**
+
+COMPETENCE OVER FAMILIARITY.
+
+---
+
+## SCENE 06 — THE APPLICATION
+
+**Timing:** 00:27–00:34  
+**Duration:** 7 seconds.
+
+**Narration:**
+
+"Judge people by their actions, competence and character. Not merely by how long you've known them."
+
+**Exact image-generation prompt:**
+
+A visually sophisticated 17th-century European historical painting depicting two distinguished aristocratic men exchanging a restrained formal handshake inside a grand palace corridor, one man formerly dressed as a military rival now standing beside a noble ruler, both displaying measured expressions of mutual respect rather than exaggerated friendliness, towering classical columns, long architectural perspective, warm golden light entering from a distant window, deep shadowed foreground, elegant historical clothing, symbolism of earned trust, reconciliation and strategic cooperation, museum-quality Baroque oil painting, cinematic psychological noir, restrained antique gold and walnut palette, exquisite natural fabric detail, vertical 9:16, no text, no watermark.
+
+**Composition:**
+- Foreground: Their joined hands.
+- Middle ground: Two figures.
+- Background: Palace corridor.
+- Hands must look anatomically realistic.
+
+**Animation:**
+- 00:27–00:29: Slow camera movement toward handshake.
+- 00:29–00:32: Subtle push-in toward both figures.
+- 00:32–00:34: Warm light gently intensifies.
+
+**Audio cues:**
+- 00:27: Soft orchestral strings enter.
+- 00:29: Subtle fabric movement.
+- 00:31: Music becomes warmer.
+- 00:33.5: Music begins fading.
+
+**On-screen typography:**
+
+JUDGE CHARACTER. NOT HISTORY.
+
+---
+
+## SCENE 07 — THE FINAL PUNCH
+
+**Timing:** 00:34–00:40  
+**Duration:** 6 seconds.
+
+**Narration:**
+
+"Trust should be earned through behaviour. Not inherited through friendship."
+
+**Exact image-generation prompt:**
+
+An empty, magnificent 17th-century European aristocratic chamber at night, two antique upholstered wooden chairs positioned far apart facing opposite directions, an enormous dark walnut table between them, a single dying candle casting delicate golden light across the room, monumental classical columns disappearing into deep black shadows, an atmosphere of philosophical solitude, subtle visual symbolism of broken trust and human relationships, exquisitely detailed Baroque still-life and architectural painting, restrained antique gold highlights, dramatic chiaroscuro, cinematic psychological noir, elegant symmetrical composition, deep negative space in the upper center, vertical 9:16, no human figures, no text, no watermark.
+
+**Composition:**
+- Foreground: Dark wooden floor and candlelight.
+- Middle ground: Two separated chairs.
+- Background: Monumental shadowed architecture.
+- Leave central negative space for final typography.
+
+**Animation:**
+- 00:34–00:36: Slow camera pull-out.
+- 00:36–00:38: Final statement fades in.
+- 00:38–00:40: Fade to complete black.
+
+**Audio cues:**
+- 00:34: Music drops significantly.
+- 00:35: Narration continues over near-silence.
+- 00:37: Single restrained piano note.
+- 00:38: Low ambient drone fades.
+- 00:39: Complete silence.
+- 00:40: End.
+
+**Final on-screen statement:**
+
+FAMILIARITY IS NOT PROOF OF LOYALTY.
+
+---
+
+# 3. MASTER AUDIO PRODUCTION SHEET
+
+Use one continuous musical bed across all seven scenes.
+
+**Music direction:**
+
+Minimalist European classical composition with dark ambient undertones.
+
+Instruments:
+- Low cello.
+- Restrained piano.
+- Soft violins.
+- Subtle atmospheric drone.
+- Occasional antique clock ticking.
+
+Avoid percussion-heavy music, EDM, trap, trailer booms and aggressive cinematic impacts.
+
+### Audio timeline
+
+| Timestamp | Audio event |
+|---|---|
+| 00:00 | Clock tick + ambient drone |
+| 00:01 | Narration starts |
+| 00:03.5 | Subtle tension swell |
+| 00:04 | Paper movement |
+| 00:06 | Isolated piano note |
+| 00:09 | Low cello enters |
+| 00:12 | Brief musical pause |
+| 00:14 | Silence before law reveal |
+| 00:15 | Orchestral swell |
+| 00:16 | Pen scratching |
+| 00:17 | Gold title chime |
+| 00:20 | Chess-piece sound |
+| 00:23 | Clock ticking returns |
+| 00:27 | Soft strings enter |
+| 00:31 | Music warms |
+| 00:34 | Music drops |
+| 00:37 | Single piano note |
+| 00:39 | Complete silence |
+| 00:40 | End |
+
+### Voice production
+
+Narration must sound:
+- Deep but natural.
+- Calm and intellectually confident.
+- Controlled and deliberate.
+- Emotionally restrained.
+- Intimate rather than theatrical.
+
+Do not overprocess the voice.
+
+Use subtle compression and equalization. Keep narration clearly above background music.
+
+Suggested mixing targets:
+- Voice: approximately -16 to -14 LUFS short-term during speech.
+- Music: approximately 18–24 dB below the voice.
+- Final master: approximately -14 LUFS integrated, with true peak no higher than -1 dBTP.
+
+# 4. EDITING AND VISUAL CONTINUITY
+
+All seven assets must belong to one coherent visual world.
+
+Maintain:
+- Consistent artistic rendering.
+- Consistent historical period.
+- Consistent color grading.
+- Consistent film grain.
+- Consistent lighting characteristics.
+- Consistent typography and safe margins.
+
+Use slow camera movements, subtle parallax, restrained cross-dissolves and occasional intentional hard cuts.
+
+Do not use the same transition for every scene.
+
+Never let motion distract from the narration.
+
+# 5. FINAL QUALITY CONTROL
+
+Before considering the episode complete, verify:
+
+1. Runtime is exactly 40 seconds.
+2. Every scene matches its assigned narration.
+3. Image compositions are suitable for 9:16 mobile viewing.
+4. Every visual asset has consistent artistic treatment.
+5. No generated image contains malformed text or watermarks.
+6. Narration is synchronized with the visual sequence.
+7. Audio cues occur at the specified timestamps.
+8. Music never competes with the voice.
+9. The law title and final statement are readable.
+10. The episode feels like a continuation of Law 1, not a reproduction of it.
+
+**IMPORTANT:** Generate each image individually using its exact prompt. Do not attempt to generate all seven scenes in one image. Preserve the original compositions when animating them.
+
+The final output must be a polished, premium psychological film—not a slideshow, generic motivational edit or AI-generated montage.
+
+**SERIES IDENTITY:** THE 48 LAWS OF POWER.
+
+**EPISODE:** 02 — NEVER PUT TOO MUCH TRUST IN FRIENDS, LEARN HOW TO USE ENEMIES.

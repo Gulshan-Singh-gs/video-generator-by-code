@@ -1,0 +1,311 @@
+# LAW 7 — GET OTHERS TO DO THE WORK FOR YOU, BUT ALWAYS TAKE THE CREDIT
+## 48 Laws of Power — Cinematic Shorts Production Prompt
+
+Create the seventh episode of a premium 40-second YouTube Shorts series based on Robert Greene's *The 48 Laws of Power*.
+
+You are an intellectually sharp, psychologically perceptive visual storyteller. Your style is analytical, sophisticated, restrained, and quietly unsettling. Explore the psychology of influence, leverage, collaboration, recognition, and the invisible structures behind visible success.
+
+Use the Claude Drawing Skill to develop the visual concepts and generate the image prompts.
+
+This episode must feel like another chapter from the same mysterious European psychological manuscript established in the previous episodes.
+
+---
+
+## 1. Core creative direction
+
+**Law:** Get Others to Do the Work for You, but Always Take the Credit
+
+**Central psychological idea:**
+
+Visible achievement often rests on invisible contributions. Power can come from understanding how to coordinate talent, knowledge, resources, and effort rather than personally performing every task.
+
+Greene's law describes the strategic value of controlling the outcome and receiving recognition. The deeper psychological lesson is to understand who contributes, who directs, and who becomes associated with success.
+
+Do not turn this into a simplistic endorsement of exploiting people. Present the uncomfortable tension between contribution, control, and recognition.
+
+**Emotional progression:**
+
+Invisible Labour → Dependency → Coordination → Recognition → Moral Ambiguity
+
+**Visual metaphor for this episode:**
+
+A grand clockwork mechanism, unseen craftsmen, an architect's model, a monumental structure, and a final figure standing before the completed achievement.
+
+Do not reuse the previous episode's masquerade, theatrical spotlight, astronomical instrument, or sculpture-gallery imagery.
+
+## 2. Permanent visual identity
+
+Maintain the established series identity:
+
+**European Intellectualism × Psychological Noir × Classical Art**
+
+Colour palette:
+- Obsidian black: `#171615`
+- Antique gold: `#B59A69`
+- Aged parchment: `#D6C7A8`
+- Dark walnut: `#493B32`
+- Muted bronze: `#756047`
+
+Visual references:
+- Renaissance and Baroque oil paintings
+- 17th-century European workshops
+- Historical architectural studios
+- Antique mechanical instruments
+- Grand libraries and stone construction halls
+- Classical paintings depicting labour, hierarchy, and authority
+- Chiaroscuro lighting and analog photographic textures
+
+Typography:
+- Main titles: Cormorant Garamond or Playfair Display
+- Secondary text: Helvetica Neue or Inter
+
+Avoid:
+- Neon colours
+- Modern corporate imagery
+- Generic AI fantasy art
+- Motivational graphics
+- Excessive transitions
+- Flashy kinetic captions
+- Cheap sepia filters
+- Modern office or startup stock imagery
+
+---
+
+## 3. Narration script and scene-by-scene storyboard
+
+**Total duration: exactly 40 seconds. Format: 9:16 vertical.**
+
+Narration should be natural, measured, intimate, and controlled. Keep the delivery precise, with deliberate pauses. Do not rush the words to fit the visuals.
+
+### SCENE 1 — THE INVISIBLE HANDS
+**00:00–00:05 | Hook**
+
+**Narration:**
+
+"Every great achievement has hands you may never see."
+
+**Exact image-generation prompt:**
+
+A monumental 17th-century European artisan workshop inspired by Baroque oil painting. Several skilled craftsmen work in the shadows on different parts of an elaborate mechanical installation. Their hands carefully shape metal, carve wood, and assemble intricate components. In the distant background, a solitary aristocratic figure observes the entire workshop from an elevated stone platform. Warm candlelight illuminates the craftsmen's hands while the observer remains partially silhouetted. Historically plausible tools and materials, detailed dark walnut furniture, antique bronze machinery, muted gold highlights, dramatic chiaroscuro, rich classical painterly texture, subtle analog film grain, vertical 9:16 composition. No text, no watermark, no modern objects.
+
+**Composition:** Craftsmen dominate the foreground; the observing figure is visible in the background.
+
+**Animation:** Slow lateral movement across the workers' hands, gradually revealing the distant observer.
+
+**Audio:**
+- 00:00: Begin with subtle workshop ambience.
+- 00:02: Introduce soft metallic hammering and wood-working sounds.
+- 00:04: Add a low orchestral drone.
+
+### SCENE 2 — THE ARCHITECT
+**00:05–00:10 | Psychological principle**
+
+**Narration:**
+
+"Some create the pieces. Others understand how the pieces fit together."
+
+**Exact image-generation prompt:**
+
+A distinguished European architect standing before a large architectural drawing table in a 17th-century design studio. An intricate miniature model of a grand stone palace occupies the centre of the table. Around it lie rolled parchment plans, measuring instruments, and bronze drafting tools. The architect studies the model with calm concentration while several assistants work quietly in the background. Candlelight illuminates the model and the architect's hands. Classical Baroque oil-painting aesthetic, dark walnut, antique gold, aged parchment, muted bronze, detailed historical materials, dramatic chiaroscuro, vertical 9:16 composition. No readable writing, no watermark.
+
+**Composition:** Architectural model in the foreground, architect in the middle ground, assistants in the background.
+
+**Animation:** Slow push-in toward the model, ending with the architect's hand hovering above the structure.
+
+**Audio:**
+- 00:05: Workshop ambience continues softly.
+- 00:07: Introduce a restrained cello note.
+- 00:09: Subtle paper movement.
+
+### SCENE 3 — THE MACHINE
+**00:10–00:16 | Escalation**
+
+**Narration:**
+
+"Influence often belongs to the person who directs the effort, not merely performs it."
+
+**Exact image-generation prompt:**
+
+An elaborate historical European clockwork mechanism inside a dark stone chamber. Multiple interconnected bronze gears, wooden shafts, and carefully engineered components operate together. In the foreground, a single gloved hand adjusts a small control lever while the complex machinery moves in the background. The hand should feel like part of the mechanism's control system rather than a supernatural force. Historically plausible Renaissance engineering, intricate craftsmanship, antique bronze, dark walnut, muted gold highlights, dramatic chiaroscuro, realistic metal textures, cinematic vertical 9:16 composition. No text, no watermark.
+
+**Composition:** Large gears fill the background. The small control lever and hand form the foreground focal point.
+
+**Animation:** Subtle mechanical rotation. Slow camera movement toward the control lever.
+
+**Audio:**
+- 00:10: Introduce quiet mechanical ticking.
+- 00:12: Soft rotating gear sounds.
+- 00:14: A restrained low orchestral swell.
+- 00:16: A precise metallic click.
+
+### SCENE 4 — THE LAW REVEALED
+**00:16–00:21 | Chapter identity**
+
+**Narration:**
+
+"Law Seven: Get Others to Do the Work for You."
+
+**Exact image-generation prompt:**
+
+An antique aged-parchment manuscript resting on a dark walnut architect's desk in a secluded European study. Beside the parchment sits a small bronze compass, an antique drafting instrument, and a miniature architectural column. A single candle illuminates the centre of the desk while the surrounding room disappears into shadow. The parchment must be completely blank, with no writing, letters, symbols, or markings. Classical Baroque still-life painting, sophisticated European intellectual atmosphere, antique gold, dark walnut, aged parchment and muted bronze palette, tactile materials, dramatic chiaroscuro, vertical 9:16 composition. No watermark.
+
+**Composition:** Manuscript centred with generous negative space for typography.
+
+**Animation:** Slow cinematic push-in. Candlelight flickers subtly.
+
+**On-screen typography (add during editing):**
+
+LAW VII
+
+GET OTHERS TO DO THE WORK FOR YOU
+
+Use antique gold for the chapter number and aged parchment for the title. Elegant serif typography. Do not overcrowd the frame.
+
+**Audio:**
+- 00:16: One deep orchestral note.
+- 00:17: Soft metallic compass sound.
+- 00:18: Minimal classical piano enters.
+- 00:20: Music briefly recedes.
+
+### SCENE 5 — THE COMPLETED STRUCTURE
+**00:21–00:27 | Strategic insight**
+
+**Narration:**
+
+"Learn to coordinate talent. Build systems that make individual effort greater."
+
+**Exact image-generation prompt:**
+
+A magnificent 17th-century European cathedral interior under construction. Skilled stonemasons, carpenters, and craftsmen work at different levels of the structure. Their activities are coordinated across the vast building. In the upper background, the elegant stone arches and columns are nearly complete. A master architect stands on a raised wooden platform, studying the overall structure. The scene should communicate the scale of coordinated human effort, not glorify a single individual. Classical historical oil painting, dramatic architectural perspective, dark walnut scaffolding, aged stone, antique gold light, muted bronze, sophisticated chiaroscuro, vertical 9:16 composition. No text, no watermark.
+
+**Composition:** Strong vertical architectural lines. Workers appear throughout the frame, with the architect positioned in the upper middle distance.
+
+**Animation:** Slow upward camera movement, revealing the height and complexity of the structure.
+
+**Audio:**
+- 00:21: Distant construction ambience.
+- 00:23: Soft hammering and stone-working sounds.
+- 00:25: Restrained strings begin to rise.
+- 00:27: Sound settles.
+
+### SCENE 6 — THE NAME ON THE MONUMENT
+**00:27–00:34 | Recognition and moral tension**
+
+**Narration:**
+
+"But remember: recognition without fairness can destroy the loyalty that made success possible."
+
+**Exact image-generation prompt:**
+
+A grand European ceremonial hall containing a monumental stone memorial plaque mounted on a dark architectural wall. A dignified aristocratic patron stands in front of it while several craftsmen and builders remain in the shadowed background. The plaque is completely blank, with no names, letters, inscriptions, or symbols. The central figure is illuminated by warm antique-gold light, while the workers behind him are still visible but less prominent. The composition should communicate the uneasy distance between visible recognition and invisible contribution. Classical Baroque historical painting, aged stone, dark walnut, antique gold and muted bronze, dramatic chiaroscuro, realistic painterly texture, vertical 9:16 composition. No text, no watermark.
+
+**Composition:** Blank plaque and patron occupy the foreground; craftsmen remain visible in the background.
+
+**Animation:** Slow lateral movement from the craftsmen toward the blank plaque, then a subtle focus transition to the patron.
+
+**Audio:**
+- 00:27: Ambient hall resonance.
+- 00:29: A restrained low cello note.
+- 00:31: Music becomes darker and more contemplative.
+- 00:34: Brief pause.
+
+### SCENE 7 — THE ARCHITECT OF THE OUTCOME
+**00:34–00:40 | Philosophical closing**
+
+**Narration:**
+
+"Build through others. But never forget who made the achievement possible."
+
+**Exact image-generation prompt:**
+
+A solitary European architect standing on a high stone terrace overlooking a magnificent completed Renaissance city. Below him, the city reveals intricate bridges, towers, workshops, courtyards, and monumental buildings. The architect is viewed from behind, holding a rolled architectural plan at his side. Warm late-afternoon light touches the rooftops while the foreground remains in deep shadow. The scene should feel reflective rather than triumphant, suggesting that great achievements are built through many hands. Classical Baroque landscape painting, rich architectural detail, antique gold, dark walnut shadows, aged stone, muted bronze, subtle analog film grain, cinematic chiaroscuro, vertical 9:16 composition. No text, no watermark.
+
+**Composition:** Architect in the lower foreground, city stretching across the background.
+
+**Animation:** Very slow pull-back, revealing the scale of the completed city.
+
+**On-screen closing text:**
+
+GREAT ACHIEVEMENTS HAVE MANY HANDS.
+
+Display the permanent series insignia and chapter identity below.
+
+**Audio:**
+- 00:34: Music nearly disappears.
+- 00:36: One restrained piano note.
+- 00:38: Let the final words resolve naturally.
+- 00:40: Clean ending.
+
+---
+
+## 4. Audio production sheet
+
+**Narration direction:**
+- Natural, mature, controlled voice.
+- Intimate and intellectually confident.
+- Slightly deep register without artificial pitch lowering.
+- No exaggerated villain voice.
+- No theatrical whispering.
+- Deliberate pauses.
+- Precise articulation.
+
+**Music direction:**
+- Minimal classical piano.
+- Low cello and restrained orchestration.
+- Subtle historical workshop ambience.
+- Occasional hammering, paper movement, and mechanical sounds.
+- No epic trailer music.
+- No aggressive percussion.
+
+**Mixing guidance:**
+- Keep narration clearly in front.
+- Music should sit approximately 18–24 dB below the voice during speech, adjusting by ear.
+- Use restrained sound effects.
+- Aim for approximately -14 LUFS integrated loudness and a true peak no higher than -1 dBTP, subject to platform requirements.
+
+## 5. Editing and motion guidelines
+
+- Canvas: 1080 × 1920, vertical 9:16.
+- Duration: exactly 40 seconds.
+- Slow, deliberate camera movement.
+- Subtle parallax and controlled focus transitions.
+- Natural cross-dissolves where appropriate.
+- Intentional hard cuts when they strengthen the narrative.
+- Avoid repetitive zooming.
+- Avoid excessive scene changes.
+- No distracting animated captions.
+- Preserve negative space and visual breathing room.
+
+## 6. Continuity requirements
+
+Maintain the permanent identity of the 48-part series:
+
+1. Consistent colour palette and visual texture.
+2. Consistent serif title typography.
+3. Recognizable chapter-opening treatment.
+4. Consistent narration character.
+5. Consistent sonic identity.
+6. Permanent closing insignia.
+7. Unique visual metaphors for every law.
+
+Each episode should feel like a different psychological chamber within the same mysterious library.
+
+## 7. Final quality-control checklist
+
+- [ ] Exact image-generation prompt for every scene.
+- [ ] Exact timestamps and narration segments.
+- [ ] Composition and animation instructions for every scene.
+- [ ] Specific audio cues for every scene.
+- [ ] Narration fits the allocated timing naturally.
+- [ ] No generated text, logos, or watermarks.
+- [ ] Law title added during editing.
+- [ ] Visual continuity with previous episodes.
+- [ ] Unique visual vocabulary for Law 7.
+- [ ] Final runtime exactly 40 seconds.
+- [ ] Permanent closing insignia included.
+
+**Creative principle:** The most important person in a complex achievement is not always the person doing the most visible work. Show the invisible architecture of influence, but leave the viewer questioning the ethics of who receives recognition.
+
+The final impression should be:
+
+*The world sees the finished monument. Few ever see the hands that built it.*

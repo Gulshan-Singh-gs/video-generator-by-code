@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>OPVE Scene Compositor — Renaissance Plates</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; height: 100%; overflow: hidden;
+      background: #050507;
+      font-family: var(--font-family, Inter, "Segoe UI", system-ui, sans-serif);
+      color: var(--text-hex, #F4F4F6);
+      -webkit-font-smoothing: antialiased;
+    }
+    #stage { position: relative; width: 100vw; height: 100vh; overflow: hidden; }
+
+    /* Layer 0: full-bleed scene plate with Ken Burns motion */
+    #layer0-scene {
+      position: absolute; inset: 0;
+      z-index: 0; overflow: hidden; background: #050507;
+    }
+    #scene-img {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transform-origin: center center;
+      will-change: transform;
+      filter: contrast(1.02) saturate(1.04) brightness(0.96);
+    }
+    /* subtle vignette + film grade */
+    #vignette {
+      position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background:
+        radial-gradient(120% 120% at 50% 42%, transparent 55%, rgba(0,0,0,0.55) 100%),
+        linear-gradient(180deg, rgba(0,0,0,0.38) 0%, transparent 22%, transparent 72%, rgba(0,0,0,0.62) 100%);
+    }
+
+    /* Layer 2: Word-Timed Kinetic Captions */
+    #layer2-captions {
+      position: absolute;
+      left: var(--safe-left, 72px); right: var(--safe-right, 72px);
+      bottom: var(--safe-bottom, 340px);
+      z-index: 20;
+      display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+      gap: 12px 16px; text-align: center; pointer-events: none;
+    }
+    .cap-word {
+      display: inline-block;
+      font-size: var(--cap-size, 64px);
+      font-weight: 800; letter-spacing: -0.02em; line-height: 1.18;
+      text-shadow: 0 4px 22px rgba(0,0,0,0.92), 0 1px 4px rgba(0,0,0,0.95);
+    }
+
+    /* Layer 3: Subtle handle watermark only (no channel wordmark) */
+    #layer3-header {
+      position: absolute;
+      top: var(--safe-top, 140px); left: var(--safe-left, 72px); right: var(--safe-right, 72px);
+      z-index: 30;
+      display: flex; align-items: center; justify-content: flex-end;
+      pointer-events: none;
+    }
+    #channel-handle {
+      font-family: var(--mono-font, monospace);
+      font-size: 18px; letter-spacing: 0.08em;
+      color: var(--accent-hex, #D4AF37);
+      opacity: 0.85;
+      text-shadow: 0 1px 6px rgba(0,0,0,0.8);
+    }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <div id="layer0-scene">
+      <img id="scene-img" alt="" draggable="false" />
+      <div id="vignette"></div>
+    </div>
+    <div id="layer2-captions"></div>
+    <div id="layer3-header">
+      <span id="channel-handle">@obsidianarchive</span>
+    </div>
+  </div>
+
+  <!--OPVE_DATA_INJECT-->
+  <script>
+    (function () {
+      const cfg = window.OPVE_CHANNEL || {};
+      const manifest = window.OPVE_MANIFEST || { beats: [], niche: "obsidian" };
+      const words = window.OPVE_WORDS || [];
+      const amplitude = window.OPVE_AMPLITUDE || { hop_seconds: 1 / 30, values: [] };
+
+      const root = document.documentElement;
+      if (cfg.font_family) root.style.setProperty("--font-family", cfg.font_family);
+      if (cfg.mono_font_family) root.style.setProperty("--mono-font", cfg.mono_font_family);
+      if (cfg.accent_hex) root.style.setProperty("--accent-hex", cfg.accent_hex);
+      if (cfg.text_hex) root.style.setProperty("--text-hex", cfg.text_hex);
+      if (cfg.safe_zone) {
+        root.style.setProperty("--safe-top", cfg.safe_zone.top_px + "px");
+        root.style.setProperty("--safe-bottom", cfg.safe_zone.bottom_px + "px");
+        root.style.setProperty("--safe-left", cfg.safe_zone.left_px + "px");
+        root.style.setProperty("--safe-right", cfg.safe_zone.right_px + "px");
+      }
+      if (cfg.caption_style) root.style.setProperty("--cap-size", cfg.caption_style.font_size_px + "px");
+
+      const handleEl = document.getElementById("channel-handle");
+      if (handleEl) handleEl.textContent = cfg.channel_handle || "@obsidianarchive";
+
+      const sceneImg = document.getElementById("scene-img");
+      const capBox = document.getElementById("layer2-captions");
+
+      const preloaded = {};
+      for (const beat of manifest.beats || []) {
+        if (beat.character_image_path && !preloaded[beat.character_image_path]) {
+          const im = new Image();
+          im.src = beat.character_image_path;
+          preloaded[beat.character_image_path] = im;
+        }
+      }
+
+      const wordsPerLine = (cfg.caption_style && cfg.caption_style.words_per_line) || 4;
+      const chunks = [];
+      for (let i = 0; i < words.length; i += wordsPerLine) {
+        const slice = words.slice(i, i + wordsPerLine);
+        chunks.push({ start: slice[0].start, end: slice[slice.length - 1].end, words: slice });
+      }
+
+      function findBeat(t) {
+        const beats = manifest.beats || [];
+        for (let i = 0; i < beats.length; i++) {
+          if (t >= beats[i].start_time && t <= beats[i].end_time) return beats[i];
+        }
+        return beats[beats.length - 1] || { mood: "dark_ambient", intensity: 0.5, start_time: 0, end_time: 1 };
+      }
+
+      function getAmplitude(t) {
+        const vals = amplitude.values || [];
+        if (!vals.length) return 0;
+        const hop = amplitude.hop_seconds || (1 / 30);
+        const idx = Math.min(vals.length - 1, Math.max(0, Math.floor(t / hop)));
+        return vals[idx] || 0;
+      }
+
+      function clamp(x, lo, hi) { return x < lo ? lo : (x > hi ? hi : x); }
+
+      function kenBurns(beat, t, amp) {
+        const d = Math.max(0.001, (beat.end_time || 1) - (beat.start_time || 0));
+        const p = clamp((t - (beat.start_time || 0)) / d, 0, 1);
+        const mv = (beat.cinematography && beat.cinematography.movement) || "push_in";
+        let s = 1.12, tx = 0, ty = 0;
+        if (mv === "push_in") s = 1.10 + 0.10 * p;
+        else if (mv === "pull_back") s = 1.20 - 0.10 * p;
+        else if (mv === "pan_right") { s = 1.16; tx = (p - 0.5) * 6; }
+        else if (mv === "pan_left") { s = 1.16; tx = (0.5 - p) * 6; }
+        else s = 1.10;
+        s += amp * 0.02;
+        return "translate3d(" + tx.toFixed(2) + "px, " + ty.toFixed(2) + "px, 0) scale(" + s.toFixed(4) + ")";
+      }
+
+      let lastSrc = "";
+      let lastChunkIdx = -1;
+
+      window.seek = function (timeSeconds, audioAmplitude) {
+        const t = Math.max(0, Number(timeSeconds) || 0);
+        const amp = (typeof audioAmplitude === "number") ? audioAmplitude : getAmplitude(t);
+        const beat = findBeat(t);
+
+        // Layer 0: scene plate
+        const src = beat.character_image_path || "";
+        if (src && src !== lastSrc) { sceneImg.src = src; lastSrc = src; }
+        sceneImg.style.transform = kenBurns(beat, t, amp);
+
+        // Layer 2: captions
+        let activeChunkIdx = -1;
+        for (let i = 0; i < chunks.length; i++) {
+          const nextStart = (i + 1 < chunks.length) ? chunks[i + 1].start : chunks[i].end + 0.5;
+          if (t >= chunks[i].start && t < nextStart) { activeChunkIdx = i; break; }
+        }
+        if (activeChunkIdx === -1) {
+          if (lastChunkIdx !== -1) { capBox.innerHTML = ""; lastChunkIdx = -1; }
+          return;
+        }
+        const chunk = chunks[activeChunkIdx];
+        if (activeChunkIdx !== lastChunkIdx) {
+          capBox.innerHTML = "";
+          chunk.words.forEach((wObj, idx) => {
+            const span = document.createElement("span");
+            span.className = "cap-word"; span.dataset.idx = String(idx);
+            span.textContent = wObj.word; capBox.appendChild(span);
+          });
+          lastChunkIdx = activeChunkIdx;
+        }
+        const inactiveOpacity = (cfg.caption_style && cfg.caption_style.inactive_opacity) || 0.48;
+        const accent = cfg.accent_hex || "#D4AF37";
+        const spans = capBox.querySelectorAll(".cap-word");
+        chunk.words.forEach((wObj, idx) => {
+          const el = spans[idx]; if (!el) return;
+          const isCurrent = t >= wObj.start && t <= wObj.end;
+          const isPast = t > wObj.end;
+          if (isCurrent) {
+            el.style.color = accent; el.style.opacity = "1"; el.style.transform = "none";
+          } else if (isPast) {
+            el.style.color = cfg.text_hex || "#F4F4F6"; el.style.opacity = "0.85"; el.style.transform = "none";
+          } else {
+            el.style.color = cfg.text_hex || "#F4F4F6"; el.style.opacity = String(inactiveOpacity); el.style.transform = "none";
+          }
+        });
+      };
+
+      window.seek(0, 0);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+# LAW 3 — CONCEAL YOUR INTENTIONS
+## 48 Laws of Power — Cinematic Shorts Production Prompt
+
+Create the third episode of a premium 40-second YouTube Shorts series based on Robert Greene's *The 48 Laws of Power*.
+
+You are an intellectually sharp, psychologically perceptive visual storyteller. Your approach is analytical, restrained, sophisticated, and quietly unsettling. Think like someone who understands the hidden mechanisms of human behaviour without feeling the need to announce that understanding.
+
+Use the Claude Drawing Skill to develop the visual concepts and generate the image prompts.
+
+The result must feel like another chapter from the same mysterious European psychological manuscript established in the previous episodes.
+
+---
+
+## 1. Core creative direction
+
+**Law:** Conceal Your Intentions
+
+**Central psychological idea:**
+People cannot interfere with a plan they cannot understand. Revealing every intention gives others the opportunity to anticipate, influence, obstruct, or manipulate your decisions. Strategic ambiguity can preserve freedom of action.
+
+**Emotional progression:**
+
+Curiosity → Uncertainty → Suspicion → Revelation → Quiet Control
+
+**Visual metaphor for this episode:**
+
+A world of hidden passages, veiled figures, sealed correspondence, architectural illusions, reflections, and concealed mechanisms.
+
+Do not reuse the previous episode's dinner table, friendship, chess, or handshake imagery. This chapter needs its own visual vocabulary.
+
+## 2. Permanent visual identity
+
+Maintain the established series identity:
+
+**European Intellectualism × Psychological Noir × Classical Art**
+
+Colour palette:
+- Obsidian black: `#171615`
+- Antique gold: `#B59A69`
+- Aged parchment: `#D6C7A8`
+- Dark walnut: `#493B32`
+- Muted bronze: `#756047`
+
+Visual references:
+- Renaissance and Baroque oil paintings
+- 17th-century European architecture
+- Candlelit corridors and hidden chambers
+- Antique maps, sealed letters, veils and mirrors
+- Classical sculpture and dramatic portraiture
+- Chiaroscuro lighting and analog photographic texture
+
+Typography:
+- Main titles: Cormorant Garamond or Playfair Display
+- Secondary text: Helvetica Neue or Inter
+
+Avoid:
+- Neon colours
+- Modern corporate imagery
+- Generic AI fantasy illustrations
+- Motivational graphics
+- Excessive transitions
+- Flashy kinetic captions
+- Cheap sepia filters
+- Text embedded in generated images
+
+## 3. Narration script and scene-by-scene storyboard
+
+**Total duration: exactly 40 seconds. Format: 9:16 vertical.**
+
+Narration must sound natural, measured, intimate, and controlled. Do not rush the delivery to fit the timeline. Preserve the pauses.
+
+### SCENE 1 — THE UNREADABLE FACE
+**00:00–00:05 | Hook**
+
+**Narration:**
+
+"The moment people understand your intentions, they can begin to interfere."
+
+**Exact image-generation prompt:**
+
+Create a sophisticated Baroque oil-painting-inspired cinematic scene in a 17th-century European palace corridor. A solitary aristocratic figure stands in the foreground, his face partially obscured by deep architectural shadow. Behind him, several distant figures observe him from an ornate balcony, unable to read his expression. Tall stone columns create layers of depth. A narrow beam of cold moonlight illuminates only part of the central figure's face. Obsidian black, antique gold, dark walnut and muted bronze palette. Dramatic chiaroscuro, authentic classical painting textures, subtle analog film grain, atmospheric psychological tension, vertical 9:16 composition. No text, no watermark, no modern objects.
+
+**Composition:** Central figure occupies the lower middle of the frame. Observers remain distant and partially obscured.
+
+**Animation:** Very slow cinematic push-in toward the partially hidden face. Slight atmospheric movement in the background.
+
+**Audio:**
+- 00:00: Begin with near silence.
+- 00:00.5: Introduce a deep, restrained ambient drone.
+- 00:02: A subtle low-frequency impact beneath the word "interfere."
+- Keep the narration dominant.
+
+### SCENE 2 — THE VEIL
+**00:05–00:10 | Psychological principle**
+
+**Narration:**
+
+"Knowledge gives others something to anticipate. Uncertainty takes that advantage away."
+
+**Exact image-generation prompt:**
+
+A mysterious European aristocratic chamber inspired by 17th-century Baroque interiors. A large antique portrait hangs on a dark walnut wall, but its central face is covered by a delicate aged fabric veil. Candlelight illuminates the edges of the veil while the portrait itself remains unreadable. A narrow corridor disappears into darkness behind it. Rich painterly texture, antique gold details, muted bronze, aged parchment highlights, deep shadows, sophisticated chiaroscuro, classical European visual language, cinematic atmosphere, vertical 9:16 framing. No text, no watermark.
+
+**Composition:** Portrait slightly off-centre. Negative space on one side for atmospheric depth.
+
+**Animation:** Slow lateral camera movement, allowing the viewer to discover the hidden portrait gradually.
+
+**Audio:**
+- 00:05: Introduce a restrained low cello note.
+- 00:07: Soft fabric movement.
+- 00:09: Let the music briefly thin out.
+
+### SCENE 3 — THE FALSE TRAIL
+**00:10–00:16 | Escalation**
+
+**Narration:**
+
+"Reveal only what serves the moment. Let others follow the explanation you choose to give."
+
+**Exact image-generation prompt:**
+
+A richly detailed antique European map spread across a dark walnut architect's desk. Several routes are drawn across the parchment, but one route disappears beneath a folded section of the map. An elegant gloved hand places a small bronze marker on a misleading route while the actual destination remains concealed beneath the paper. Candlelight creates dramatic shadows across the map. Antique cartographic details, classical still-life composition, Renaissance painting influence, aged parchment, muted bronze, dark walnut, cinematic chiaroscuro, realistic tactile materials, vertical 9:16. No readable writing, no text, no watermark.
+
+**Composition:** Overhead three-quarter angle. The folded map should be the visual focal point.
+
+**Animation:** Slow downward camera movement toward the hidden route. The gloved hand moves subtly, never dramatically.
+
+**Audio:**
+- 00:10: Introduce a faint ticking sound.
+- 00:12: Soft paper movement.
+- 00:14: A restrained musical pulse begins.
+- Avoid dramatic percussion.
+
+### SCENE 4 — THE LAW REVEALED
+**00:16–00:21 | Chapter identity**
+
+**Narration:**
+
+"Law Three: Conceal Your Intentions."
+
+**Exact image-generation prompt:**
+
+An antique aged-parchment manuscript resting on a magnificent dark walnut writing desk in a secluded European study. A single candle illuminates the centre of the parchment while the surrounding room falls into deep black shadow. An antique bronze seal, a closed ink bottle, and a feather quill sit beside the manuscript. The parchment must be completely blank, with no writing, symbols, letters, or markings. Classical Baroque still-life painting, sophisticated European intellectual atmosphere, rich tactile details, subtle film grain, dramatic chiaroscuro, vertical 9:16 composition.
+
+**Composition:** Manuscript centred, photographed from a slightly elevated angle. Preserve clear space for the title.
+
+**Animation:** Slow, almost imperceptible push-in. Candlelight flickers subtly.
+
+**On-screen typography (add during editing):**
+
+LAW III
+
+CONCEAL YOUR INTENTIONS
+
+Use antique gold for the law number and aged parchment for the title. Elegant serif typography. No flashy animation.
+
+**Audio:**
+- 00:16: A single deep orchestral note.
+- 00:17: Subtle metallic seal sound.
+- 00:18: Minimal classical piano enters.
+- 00:20: Brief pause before the next scene.
+
+### SCENE 5 — THE HIDDEN MECHANISM
+**00:21–00:27 | Strategic insight**
+
+**Narration:**
+
+"Not every thought needs an audience. Not every destination needs a public map."
+
+**Exact image-generation prompt:**
+
+A mysterious historical European mechanical installation hidden inside an ornate stone wall. A small bronze lever is visible in the foreground, while behind a partially opened architectural panel, intricate gears and hidden mechanisms disappear into darkness. A narrow ray of candlelight reveals only a fraction of the machinery. The mechanism should feel historically plausible, handcrafted, and intellectually intriguing, not steampunk or science fiction. Baroque architectural details, aged stone, antique bronze, deep walnut shadows, dramatic chiaroscuro, painterly realism, vertical 9:16 cinematic composition. No text, no watermark.
+
+**Composition:** The visible lever occupies the foreground. Hidden machinery creates depth behind it.
+
+**Animation:** Slow lateral reveal of the concealed mechanism. Very subtle movement in one gear, as if the mechanism has just been activated.
+
+**Audio:**
+- 00:21: Soft mechanical click.
+- 00:23: Low, restrained metallic movement.
+- 00:25: Cello and ambient drone build slightly.
+- 00:27: Allow the sound to settle.
+
+### SCENE 6 — THE OBSERVER
+**00:27–00:34 | Practical application**
+
+**Narration:**
+
+"Speak carefully. Observe patiently. Let your actions reveal only what they must."
+
+**Exact image-generation prompt:**
+
+A solitary European scholar standing beside a tall arched window in a dim historical library. He holds a closed leather-bound book against his side and gazes outside through the glass. The window reflects his face faintly, creating two overlapping impressions of the same person: one visible, one hidden in reflection. Tall shelves of antique books recede into darkness. Candlelight and cold moonlight meet across the room. Classical Baroque painting influence, psychological symbolism, sophisticated composition, antique gold, dark walnut, aged parchment and obsidian palette, cinematic chiaroscuro, vertical 9:16. No text, no watermark.
+
+**Composition:** Figure positioned to one side. Reflection should be clearly visible but subtly distorted.
+
+**Animation:** Slow push toward the window reflection. A gentle focus transition from the figure to the reflection.
+
+**Audio:**
+- 00:27: Piano becomes slightly more prominent.
+- 00:30: A soft sustained string layer enters.
+- 00:33: Music begins to recede, leaving space for the final statement.
+
+### SCENE 7 — THE CLOSED DOOR
+**00:34–00:40 | Philosophical closing**
+
+**Narration:**
+
+"Your plans are yours to reveal. Until then, silence is also a form of control."
+
+**Exact image-generation prompt:**
+
+A monumental, ancient European palace doorway standing slightly open at the end of a long dark stone corridor. A narrow line of warm antique-gold light escapes through the opening, revealing almost nothing beyond it. The corridor is empty. Intricate architectural carvings disappear into deep shadow. The atmosphere should communicate mystery, restraint, and deliberate concealment rather than horror. Classical Baroque architectural painting, monumental perspective, rich aged stone textures, muted bronze highlights, obsidian shadows, subtle analog film grain, cinematic chiaroscuro, vertical 9:16 composition. No people, no text, no watermark.
+
+**Composition:** Strong symmetrical perspective. Door positioned at the centre of the distant vanishing point.
+
+**Animation:** Very slow pull-back, increasing the sense of distance. The light behind the door remains constant.
+
+**On-screen closing text:**
+
+SILENCE IS ALSO A FORM OF CONTROL.
+
+Below it, display the permanent series insignia and chapter identity.
+
+**Audio:**
+- 00:34: Music nearly disappears.
+- 00:36: One restrained low orchestral note.
+- 00:38: Let the final words land over near silence.
+- 00:40: Clean audio ending. No abrupt musical cut.
+
+---
+
+## 4. Audio production sheet
+
+Create a coherent soundscape across all seven scenes.
+
+**Narration direction:**
+- Natural, mature, controlled voice.
+- Intimate and intellectually confident.
+- Slightly deep register, without artificially lowering pitch.
+- No exaggerated villain voice.
+- No theatrical whispering.
+- Deliberate pauses between ideas.
+- Crisp pronunciation and restrained emotional delivery.
+
+**Music direction:**
+- Minimal classical piano.
+- Low cello and dark ambient orchestration.
+- Occasional restrained metallic textures.
+- No epic trailer music.
+- No aggressive percussion.
+- Music must never compete with the narration.
+
+**Mixing guidance:**
+- Keep narration clearly in front.
+- Music should sit approximately 18–24 dB below the voice during speech, adjusting by ear.
+- Use subtle room ambience rather than excessive sound effects.
+- Aim for approximately -14 LUFS integrated loudness and a true peak no higher than -1 dBTP, subject to platform and final mastering requirements.
+
+## 5. Editing and motion guidelines
+
+- Canvas: 1080 × 1920, vertical 9:16.
+- Duration: exactly 40 seconds.
+- Use slow, deliberate camera movement.
+- Prefer subtle parallax, gentle push-ins, lateral reveals, and controlled focus transitions.
+- Use cross-dissolves where the visual ideas naturally connect.
+- Use intentional hard cuts when they strengthen the psychological progression.
+- Avoid repetitive zooming.
+- Avoid rapid scene changes.
+- Avoid distracting subtitles or animated words.
+- Keep the narration readable and the visual atmosphere uninterrupted.
+
+## 6. Continuity requirements
+
+This episode must preserve the permanent visual identity of the 48-part series:
+
+1. Consistent palette and visual texture.
+2. Consistent serif title typography.
+3. Recognizable chapter-opening treatment.
+4. Consistent narration character.
+5. Consistent sound-design philosophy.
+6. Consistent closing insignia.
+7. Different visual metaphors for every law.
+
+The series should feel like 48 different chapters of one mysterious intellectual work. Each chapter should have its own visual vocabulary and emotional progression.
+
+## 7. Final quality-control checklist
+
+Before delivering the production assets, verify:
+
+- [ ] Every scene has an exact image-generation prompt.
+- [ ] Every scene has a precise timestamp and narration segment.
+- [ ] Every scene has composition and animation instructions.
+- [ ] Every scene has specific audio cues.
+- [ ] The narration fits its allocated duration naturally.
+- [ ] No generated image contains text, logos, or watermarks.
+- [ ] The law title is added during editing, not generated inside the image.
+- [ ] The visual identity matches the previous chapters.
+- [ ] The visual metaphors are unique to Law 3.
+- [ ] The final video is exactly 40 seconds.
+- [ ] The closing insignia is consistent with the series.
+
+**Creative principle:** Do not illustrate the concept too literally. Make the viewer feel that something is being deliberately withheld. The mystery should exist in the composition itself, not merely in the narration.
+
+The final result should leave the audience with one unsettling thought:
+
+*Perhaps the most revealing thing about a person is not what they tell you, but what they choose not to reveal.*

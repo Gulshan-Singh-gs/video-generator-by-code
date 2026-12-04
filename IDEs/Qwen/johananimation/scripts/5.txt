@@ -1,0 +1,310 @@
+# LAW 5 — SO MUCH DEPENDS ON REPUTATION — GUARD IT WITH YOUR LIFE
+## 48 Laws of Power — Cinematic Shorts Production Prompt
+
+Create the fifth episode of a premium 40-second YouTube Shorts series based on Robert Greene's *The 48 Laws of Power*.
+
+You are an intellectually sharp, psychologically perceptive visual storyteller. Your style is analytical, sophisticated, restrained, and quietly unsettling. Understand how perception shapes human behaviour, status, trust, and influence.
+
+Use the Claude Drawing Skill to develop the visual concepts and generate the image prompts.
+
+This must feel like another chapter from the same mysterious European psychological manuscript established in the previous episodes.
+
+---
+
+## 1. Core creative direction
+
+**Law:** So Much Depends on Reputation — Guard It with Your Life
+
+**Central psychological idea:**
+
+Reputation is the image of you that exists in other people's minds. It often reaches a room before you do. People use it to interpret your actions, judge your credibility, and decide how to treat you.
+
+A strong reputation can create trust and opportunity. A damaged one can make even innocent actions appear suspicious. It takes time to establish, but a single careless moment can alter how others perceive you.
+
+This is not a lesson in pretending to be someone you're not. It is about understanding that perception has consequences.
+
+**Emotional progression:**
+
+Recognition → Admiration → Vulnerability → Damage → Realization → Restoration
+
+**Visual metaphor for this episode:**
+
+A grand historical portrait, a gallery of framed images, a sculptor restoring a damaged bust, a public square, and a single illuminated painting.
+
+Do not reuse the previous episode's opera house, unfinished letter, quill, or silent-listener imagery.
+
+## 2. Permanent visual identity
+
+Maintain the established series identity:
+
+**European Intellectualism × Psychological Noir × Classical Art**
+
+Colour palette:
+- Obsidian black: `#171615`
+- Antique gold: `#B59A69`
+- Aged parchment: `#D6C7A8`
+- Dark walnut: `#493B32`
+- Muted bronze: `#756047`
+
+Visual references:
+- Renaissance and Baroque oil paintings
+- 17th-century European portrait galleries
+- Classical sculpture and marble busts
+- Aristocratic interiors and grand staircases
+- Antique frames, mirrors, and restoration studios
+- Chiaroscuro lighting and analog photographic textures
+
+Typography:
+- Main titles: Cormorant Garamond or Playfair Display
+- Secondary text: Helvetica Neue or Inter
+
+Avoid:
+- Neon colours
+- Modern corporate imagery
+- Generic AI fantasy art
+- Motivational graphics
+- Excessive transitions
+- Flashy kinetic captions
+- Cheap sepia filters
+- Generic social-media or online-profile imagery
+
+---
+
+## 3. Narration script and scene-by-scene storyboard
+
+**Total duration: exactly 40 seconds. Format: 9:16 vertical.**
+
+Narration should be natural, measured, intimate, and controlled. Avoid theatrical delivery. The pacing should allow the visuals to carry part of the meaning.
+
+### SCENE 1 — THE PORTRAIT
+**00:00–00:05 | Hook**
+
+**Narration:**
+
+"Your reputation enters the room before you do."
+
+**Exact image-generation prompt:**
+
+A monumental 17th-century European portrait gallery inspired by Baroque oil painting. At the centre hangs a magnificent framed portrait of a distinguished aristocratic figure, painted with extraordinary detail. Several smaller portraits line the distant walls, but the central portrait commands the entire composition. Warm antique-gold candlelight illuminates the central frame while the surrounding gallery recedes into deep shadow. Rich dark walnut panelling, carved gilded frames, realistic oil-painting texture, sophisticated European historical atmosphere, dramatic chiaroscuro, subtle analog film grain, vertical 9:16 composition. No readable text, no watermark, no modern objects.
+
+**Composition:** The central portrait dominates the frame. Use strong architectural perspective to make the gallery feel monumental.
+
+**Animation:** Slow cinematic push-in toward the portrait. Keep the painted face completely still.
+
+**Audio:**
+- 00:00: Begin with a low ambient drone.
+- 00:01: Add subtle footsteps echoing through a distant corridor.
+- 00:03: Introduce a restrained orchestral note beneath "before you do."
+
+### SCENE 2 — THE IMAGE PEOPLE REMEMBER
+**00:05–00:10 | Psychological principle**
+
+**Narration:**
+
+"People judge you through the image they've already formed of you."
+
+**Exact image-generation prompt:**
+
+A sophisticated Baroque composition inside a European aristocratic residence. Several elegantly dressed figures stand before a large framed portrait, observing it with expressions of admiration and curiosity. The portrait itself is illuminated by warm candlelight, while the observers remain partly in shadow. Their faces are subtle and psychologically ambiguous, suggesting that each person interprets the same image differently. Rich classical architecture, antique gold frames, dark walnut walls, aged parchment highlights, realistic oil-painting texture, dramatic chiaroscuro, vertical 9:16 composition. No text, no watermark.
+
+**Composition:** Portrait occupies the upper central area; observers appear in the lower foreground.
+
+**Animation:** Gentle lateral camera movement across the observers, ending on the portrait.
+
+**Audio:**
+- 00:05: Soft room ambience.
+- 00:07: A faint string layer enters.
+- 00:09: Slight musical pause.
+
+### SCENE 3 — THE CRACK
+**00:10–00:16 | Escalation**
+
+**Narration:**
+
+"Trust can take years to build. One careless moment can put it in doubt."
+
+**Exact image-generation prompt:**
+
+A close-up of an ornate antique gilded portrait frame hanging on a dark European palace wall. The painting inside depicts a dignified historical figure, but a narrow crack has appeared across the painted surface, beginning near the edge of the face. The crack should look like damage to an old oil painting, not a wound or injury. A small fragment of aged varnish has begun to peel away. Candlelight catches the damaged surface while the rest of the painting remains in darkness. Highly detailed Baroque painting textures, antique gold, dark walnut, muted bronze, dramatic chiaroscuro, vertical 9:16 cinematic composition. No text, no watermark.
+
+**Composition:** Tight close-up. The crack should be clearly visible without becoming exaggerated.
+
+**Animation:** Slow push-in toward the crack. Use a subtle focus transition from the gilded frame to the damaged painting.
+
+**Audio:**
+- 00:10: Introduce a faint metallic resonance.
+- 00:12: A subtle dry cracking sound.
+- 00:14: Low cello note builds gently.
+- 00:16: Brief restrained impact.
+
+### SCENE 4 — THE LAW REVEALED
+**00:16–00:21 | Chapter identity**
+
+**Narration:**
+
+"Law Five: Guard Your Reputation."
+
+**Exact image-generation prompt:**
+
+An antique aged-parchment manuscript resting on a dark walnut restoration desk in a secluded European studio. A small gilded portrait frame, a fine restoration brush, and a bronze seal sit beside the parchment. A candle illuminates the centre of the desk, creating rich reflections on the aged gold frame. The parchment must remain completely blank, with no writing, letters, symbols, or markings. Classical Baroque still-life painting, refined European intellectual atmosphere, tactile materials, antique gold, dark walnut and muted bronze palette, dramatic chiaroscuro, vertical 9:16 composition. No watermark.
+
+**Composition:** Manuscript centred with generous negative space for typography.
+
+**Animation:** Slow push-in. Candlelight flickers subtly.
+
+**On-screen typography (add during editing):**
+
+LAW V
+
+GUARD YOUR REPUTATION
+
+Use antique gold for the chapter number and aged parchment for the title. Elegant serif typography. No flashy animation.
+
+**Audio:**
+- 00:16: One deep orchestral note.
+- 00:17: Soft metallic frame sound.
+- 00:18: Minimal classical piano enters.
+- 00:20: Music recedes slightly.
+
+### SCENE 5 — THE RESTORATION
+**00:21–00:27 | Strategic insight**
+
+**Narration:**
+
+"Protect what you've earned. Correct mistakes before they become your identity."
+
+**Exact image-generation prompt:**
+
+A historical European art restoration studio inspired by Renaissance workshops. An experienced conservator carefully restores a damaged oil portrait using a fine brush. The portrait shows a dignified aristocratic figure. One section of the painting has been carefully cleaned and restored, while the remaining surface still shows age and damage. The conservator's hands are steady and precise. Warm directional candlelight illuminates the brush and canvas. Rich dark walnut furniture, antique gold details, aged parchment, muted bronze, realistic painterly textures, classical composition, dramatic chiaroscuro, vertical 9:16 framing. No readable text, no watermark.
+
+**Composition:** Close-up of the conservator's hand and brush, with the portrait filling the background.
+
+**Animation:** Gentle lateral movement following the brush. Avoid making the restoration appear magically instantaneous.
+
+**Audio:**
+- 00:21: Soft brush movement.
+- 00:23: Subtle wood and studio ambience.
+- 00:25: A restrained string layer enters.
+- 00:27: Music settles.
+
+### SCENE 6 — THE PUBLIC JUDGMENT
+**00:27–00:34 | Practical application**
+
+**Narration:**
+
+"Be consistent. Let your conduct support the image your words create."
+
+**Exact image-generation prompt:**
+
+A grand 17th-century European public courtyard surrounded by ornate stone architecture. A dignified historical figure walks calmly through the centre while several townspeople and aristocrats observe from the edges of the courtyard. Their expressions are thoughtful rather than exaggerated. The central figure is neither celebrating nor seeking attention; his posture is composed and self-assured. Soft late-afternoon light falls across the stone floor, while the surrounding architecture remains shadowed. Classical European oil-painting aesthetic, dark walnut, antique gold, aged parchment and muted bronze palette, sophisticated historical realism, cinematic chiaroscuro, vertical 9:16 composition. No text, no watermark.
+
+**Composition:** Central figure occupies the middle distance. Observers frame the sides of the scene.
+
+**Animation:** Slow forward tracking movement, maintaining the central figure's composure.
+
+**Audio:**
+- 00:27: Subtle courtyard ambience.
+- 00:29: Restrained piano and cello.
+- 00:32: Music begins to recede.
+- 00:34: Brief pause.
+
+### SCENE 7 — THE LASTING IMAGE
+**00:34–00:40 | Philosophical closing**
+
+**Narration:**
+
+"Your reputation is fragile. Build it through actions, not appearances."
+
+**Exact image-generation prompt:**
+
+A solitary, magnificent Renaissance oil portrait displayed in an otherwise empty European gallery. The portrait is illuminated by a narrow beam of warm antique-gold light. The surrounding walls are dark and monumental, with subtle traces of age and classical architectural detail. The painting appears carefully preserved, dignified, and timeless. No observers are present. The image should communicate endurance, memory, and the weight of public perception. Baroque chiaroscuro, realistic oil-painting texture, antique gold frame, dark walnut shadows, subtle analog film grain, sophisticated European psychological atmosphere, vertical 9:16 composition. No text, no watermark.
+
+**Composition:** Symmetrical framing. Portrait centred with darkness surrounding it.
+
+**Animation:** Very slow pull-back, allowing the portrait to become smaller within the gallery.
+
+**On-screen closing text:**
+
+REPUTATION IS BUILT THROUGH ACTION.
+
+Display the permanent series insignia and chapter identity below.
+
+**Audio:**
+- 00:34: Music nearly disappears.
+- 00:36: One restrained piano note.
+- 00:38: Let the final words resolve naturally.
+- 00:40: Clean ending.
+
+---
+
+## 4. Audio production sheet
+
+**Narration direction:**
+- Natural, mature, controlled voice.
+- Intimate and intellectually confident.
+- Slightly deep register without artificial pitch lowering.
+- No exaggerated villain voice.
+- No theatrical whispering.
+- Deliberate pauses.
+- Precise articulation.
+
+**Music direction:**
+- Minimal classical piano.
+- Low cello and restrained orchestration.
+- Subtle gallery ambience.
+- Occasional footsteps, brush movement, and metallic resonance.
+- No epic trailer music.
+- No aggressive percussion.
+
+**Mixing guidance:**
+- Keep narration clearly in front.
+- Music should sit approximately 18–24 dB below the voice during speech, adjusting by ear.
+- Use restrained sound effects.
+- Aim for approximately -14 LUFS integrated loudness and a true peak no higher than -1 dBTP, subject to platform requirements.
+
+## 5. Editing and motion guidelines
+
+- Canvas: 1080 × 1920, vertical 9:16.
+- Duration: exactly 40 seconds.
+- Slow, deliberate camera movement.
+- Subtle parallax and controlled focus transitions.
+- Natural cross-dissolves where appropriate.
+- Intentional hard cuts when they strengthen the narrative.
+- Avoid repetitive zooming.
+- Avoid excessive scene changes.
+- No distracting animated captions.
+- Preserve negative space and visual breathing room.
+
+## 6. Continuity requirements
+
+Maintain the permanent identity of the 48-part series:
+
+1. Consistent colour palette and visual texture.
+2. Consistent serif title typography.
+3. Recognizable chapter-opening treatment.
+4. Consistent narration character.
+5. Consistent sonic identity.
+6. Permanent closing insignia.
+7. Unique visual metaphors for every law.
+
+Each episode should feel like a different psychological chamber within the same mysterious library.
+
+## 7. Final quality-control checklist
+
+- [ ] Exact image-generation prompt for every scene.
+- [ ] Exact timestamps and narration segments.
+- [ ] Composition and animation instructions for every scene.
+- [ ] Specific audio cues for every scene.
+- [ ] Narration fits the allocated timing naturally.
+- [ ] No generated text, logos, or watermarks.
+- [ ] Law title added during editing.
+- [ ] Visual continuity with previous episodes.
+- [ ] Unique visual vocabulary for Law 5.
+- [ ] Final runtime exactly 40 seconds.
+- [ ] Permanent closing insignia included.
+
+**Creative principle:** Reputation is not simply what people say about you. It is the lens through which they interpret everything you do. Make the imagery feel like a portrait that exists independently of the person it represents.
+
+The final impression should be:
+
+*People may forget what you said. They rarely forget what they came to believe about you.*s

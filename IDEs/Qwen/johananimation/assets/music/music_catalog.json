@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "tracks": [
+    {
+      "track_id": "trk_000_obsidian_lattice_pulse",
+      "filename": "obsidian_lattice_pulse.wav",
+      "path": "assets/music/analytical/obsidian_lattice_pulse.wav",
+      "mood": "analytical",
+      "bpm": 115.4,
+      "key": "D minor",
+      "fundamental_hz": 73.4,
+      "rms_db": -32.0,
+      "duration_seconds": 16.0
+    },
+    {
+      "track_id": "trk_001_obsidian_void_drone",
+      "filename": "obsidian_void_drone.wav",
+      "path": "assets/music/dark_ambient/obsidian_void_drone.wav",
+      "mood": "dark_ambient",
+      "bpm": 115.4,
+      "key": "C minor",
+      "fundamental_hz": 65.4,
+      "rms_db": -32.89,
+      "duration_seconds": 16.0
+    },
+    {
+      "track_id": "trk_002_obsidian_tension_riser",
+      "filename": "obsidian_tension_riser.wav",
+      "path": "assets/music/tense/obsidian_tension_riser.wav",
+      "mood": "tense",
+      "bpm": 107.1,
+      "key": "E minor",
+      "fundamental_hz": 82.4,
+      "rms_db": -31.41,
+      "duration_seconds": 16.0
+    }
+  ]
+}

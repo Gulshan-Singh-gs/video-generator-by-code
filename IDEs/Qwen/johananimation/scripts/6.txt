@@ -1,0 +1,308 @@
+# LAW 6 — COURT ATTENTION AT ALL COSTS
+## 48 Laws of Power — Cinematic Shorts Production Prompt
+
+Create the sixth episode of a premium 40-second YouTube Shorts series based on Robert Greene's *The 48 Laws of Power*.
+
+You are an intellectually sharp, psychologically perceptive visual storyteller. Your style is analytical, sophisticated, restrained, and quietly unsettling. You understand how attention, curiosity, visibility, and human perception influence social power.
+
+Use the Claude Drawing Skill to develop the visual concepts and generate the image prompts.
+
+This episode must feel like another chapter from the same mysterious European psychological manuscript established in the previous episodes.
+
+---
+
+## 1. Core creative direction
+
+**Law:** Court Attention at All Costs
+
+**Central psychological idea:**
+
+Being capable is not always enough. People cannot notice qualities they never encounter. Attention shapes what becomes memorable, discussed, and influential.
+
+In a crowded environment, blending into the background can make even exceptional work invisible. Distinctiveness creates recognition, but attention without substance is temporary. The objective is not to become loud or desperate for approval; it is to become impossible to overlook for the right reasons.
+
+**Emotional progression:**
+
+Anonymity → Curiosity → Contrast → Fascination → Recognition
+
+**Visual metaphor for this episode:**
+
+A crowded masquerade, a single illuminated figure, a theatrical spotlight, an extraordinary sculpture, and a gallery where one object commands attention.
+
+Do not reuse the previous episode's portrait gallery, damaged painting, restoration brush, or public courtyard.
+
+## 2. Permanent visual identity
+
+Maintain the established series identity:
+
+**European Intellectualism × Psychological Noir × Classical Art**
+
+Colour palette:
+- Obsidian black: `#171615`
+- Antique gold: `#B59A69`
+- Aged parchment: `#D6C7A8`
+- Dark walnut: `#493B32`
+- Muted bronze: `#756047`
+
+Visual references:
+- Renaissance and Baroque oil paintings
+- 17th-century European masquerade balls
+- Classical theatre and theatrical architecture
+- Grand staircases and candlelit halls
+- Sculptures, unusual objects, and dramatic compositions
+- Chiaroscuro lighting and analog photographic textures
+
+Typography:
+- Main titles: Cormorant Garamond or Playfair Display
+- Secondary text: Helvetica Neue or Inter
+
+Avoid:
+- Neon colours
+- Modern corporate imagery
+- Generic AI fantasy art
+- Motivational graphics
+- Excessive transitions
+- Flashy kinetic captions
+- Cheap sepia filters
+- Generic social-media attention imagery
+
+---
+
+## 3. Narration script and scene-by-scene storyboard
+
+**Total duration: exactly 40 seconds. Format: 9:16 vertical.**
+
+Narration should be natural, measured, intimate, and controlled. Do not rush the delivery. Each line should feel like a deliberate observation.
+
+### SCENE 1 — THE INVISIBLE MAN
+**00:00–00:05 | Hook**
+
+**Narration:**
+
+"Being the best means little if nobody notices."
+
+**Exact image-generation prompt:**
+
+A magnificent 17th-century European masquerade ball inside a grand Baroque palace. Dozens of aristocrats in elaborate historical clothing and elegant masks fill the ballroom. At the centre, one ordinary-looking figure stands almost completely obscured among the crowd. Massive chandeliers cast fragmented antique-gold light across the room. The scene feels visually rich but strangely anonymous, with no single person immediately commanding attention. Classical Baroque oil-painting aesthetic, intricate architecture, dark walnut, muted bronze, obsidian shadows, realistic painterly texture, dramatic chiaroscuro, vertical 9:16 composition. No text, no watermark, no modern objects.
+
+**Composition:** Dense crowd fills the frame. The central figure is difficult to distinguish at first glance.
+
+**Animation:** Slow push through the crowd, creating a sense of visual discovery.
+
+**Audio:**
+- 00:00: Begin with layered ballroom ambience.
+- 00:02: Add distant footsteps and indistinct conversation.
+- 00:04: Introduce a restrained low orchestral note.
+
+### SCENE 2 — THE MOMENT OF DISTINCTION
+**00:05–00:10 | Psychological principle**
+
+**Narration:**
+
+"Attention is drawn to what breaks the pattern."
+
+**Exact image-generation prompt:**
+
+A grand European ballroom filled with aristocrats wearing dark, muted historical clothing. At the far end of the room, one elegant figure wears a striking but tasteful antique-gold cloak. A narrow shaft of warm light falls across this figure while the surrounding crowd remains in shadow. The contrast should feel sophisticated rather than extravagant. Classical Baroque painting, dramatic light and shadow, richly detailed historical costumes, deep walnut, antique gold, muted bronze, subtle analog film grain, vertical 9:16 composition. No text, no watermark.
+
+**Composition:** The distinctive figure is positioned in the upper central area, surrounded by darker silhouettes.
+
+**Animation:** Gradual focus transition from the crowd to the illuminated figure.
+
+**Audio:**
+- 00:05: Ballroom ambience softens.
+- 00:07: A subtle string note rises.
+- 00:09: Brief pause.
+
+### SCENE 3 — THE POWER OF THE UNEXPECTED
+**00:10–00:16 | Escalation**
+
+**Narration:**
+
+"Predictability makes you forgettable. Distinction makes people look twice."
+
+**Exact image-generation prompt:**
+
+An extraordinary classical marble sculpture displayed in a dark European palace chamber. The sculpture depicts a human figure in a dynamic, unusual pose, with one arm extended toward an unseen point beyond the frame. It is illuminated by a narrow shaft of antique-gold light. Several smaller conventional sculptures stand in the shadows around it, making the central sculpture visually distinctive. Historically plausible Renaissance sculptural craftsmanship, detailed marble texture, classical European interior, dark walnut and muted bronze, dramatic chiaroscuro, cinematic vertical 9:16 composition. No text, no watermark.
+
+**Composition:** The central sculpture dominates the frame. Secondary sculptures remain subtle.
+
+**Animation:** Slow upward camera movement, revealing the sculpture gradually from base to face.
+
+**Audio:**
+- 00:10: Introduce a low cello note.
+- 00:12: Subtle stone-room ambience.
+- 00:14: A restrained orchestral swell.
+- 00:16: Resolve into a soft impact.
+
+### SCENE 4 — THE LAW REVEALED
+**00:16–00:21 | Chapter identity**
+
+**Narration:**
+
+"Law Six: Court Attention at All Costs."
+
+**Exact image-generation prompt:**
+
+An antique aged-parchment manuscript resting on a dark walnut desk inside a secluded European study. A small ornate bronze theatrical mask and a single candle sit beside the parchment. The mask is partially illuminated, its expression mysterious and ambiguous. The parchment must be completely blank, with no writing, letters, symbols, or markings. Classical Baroque still-life painting, sophisticated European intellectual atmosphere, antique gold, dark walnut, aged parchment and muted bronze palette, tactile materials, dramatic chiaroscuro, vertical 9:16 composition. No watermark.
+
+**Composition:** Manuscript centred with generous negative space for the title. The theatrical mask is a secondary visual element.
+
+**Animation:** Slow cinematic push-in. Candlelight flickers gently.
+
+**On-screen typography (add during editing):**
+
+LAW VI
+
+COURT ATTENTION AT ALL COSTS
+
+Use antique gold for the chapter number and aged parchment for the title. Elegant serif typography. No flashy animation.
+
+**Audio:**
+- 00:16: One deep orchestral note.
+- 00:17: Soft metallic mask movement.
+- 00:18: Minimal classical piano enters.
+- 00:20: Music briefly recedes.
+
+### SCENE 5 — THE SPOTLIGHT
+**00:21–00:27 | Strategic insight**
+
+**Narration:**
+
+"Be distinctive. Offer something memorable. Give people a reason to notice."
+
+**Exact image-generation prompt:**
+
+An empty 17th-century European theatre stage with an enormous dark velvet curtain. A single antique-gold spotlight illuminates an unusual sculptural object at the centre of the stage: an elegant bronze astronomical instrument with intricate rings and celestial markings. The object should look historically plausible, handcrafted, and visually fascinating. The surrounding stage is nearly black, with subtle architectural details barely visible. Classical theatrical atmosphere, Baroque still-life influence, antique gold, muted bronze, dark walnut, dramatic chiaroscuro, realistic materials, cinematic vertical 9:16 composition. No readable text, no watermark.
+
+**Composition:** The instrument is centred in the spotlight. The surrounding darkness creates strong visual isolation.
+
+**Animation:** Very slow push-in toward the instrument. A gentle light movement reveals its intricate structure.
+
+**Audio:**
+- 00:21: A soft theatrical curtain movement.
+- 00:23: Subtle metallic resonance.
+- 00:25: Restrained strings begin to rise.
+- 00:27: Let the sound settle.
+
+### SCENE 6 — SUBSTANCE BEHIND THE IMAGE
+**00:27–00:34 | Practical application**
+
+**Narration:**
+
+"But attention without substance disappears as quickly as it arrives."
+
+**Exact image-generation prompt:**
+
+A historical European sculptor's workshop inspired by the Renaissance. A master sculptor carefully works on a magnificent marble figure while unfinished stone blocks and tools surround the studio. Warm natural light enters through a high arched window, illuminating the craftsmanship and fine marble dust in the air. The sculptor's expression is focused, not theatrical. The image should communicate discipline, skill, and substance behind visible excellence. Classical Renaissance workshop aesthetic, detailed stone and wood textures, antique gold highlights, dark walnut, aged parchment tones, cinematic chiaroscuro, vertical 9:16 composition. No text, no watermark.
+
+**Composition:** The sculptor and the unfinished work occupy the centre. Tools and stone blocks add depth.
+
+**Animation:** Slow lateral movement across the sculptor's hands and the emerging sculpture.
+
+**Audio:**
+- 00:27: Introduce subtle workshop ambience.
+- 00:29: Gentle chisel-on-stone sound.
+- 00:31: Restrained piano and cello.
+- 00:34: Music begins to recede.
+
+### SCENE 7 — THE LASTING IMPRESSION
+**00:34–00:40 | Philosophical closing**
+
+**Narration:**
+
+"Be memorable for what you bring, not merely for being seen."
+
+**Exact image-generation prompt:**
+
+A monumental European museum chamber with a single extraordinary classical sculpture displayed on a dark stone pedestal. A narrow shaft of warm antique-gold light illuminates the sculpture while the surrounding chamber remains in deep obsidian shadow. Tall architectural columns disappear into darkness, creating an immense sense of scale. The sculpture is elegant, distinctive, and timeless, with carefully detailed marble craftsmanship. Classical Baroque architectural painting, antique gold, muted bronze, dark walnut, subtle analog film grain, sophisticated European atmosphere, dramatic chiaroscuro, vertical 9:16 composition. No people, no text, no watermark.
+
+**Composition:** Strong symmetrical perspective. The sculpture is centred and visually dominant.
+
+**Animation:** Very slow pull-back, revealing the scale of the chamber while preserving the sculpture's prominence.
+
+**On-screen closing text:**
+
+BE MEMORABLE FOR WHAT YOU BRING.
+
+Display the permanent series insignia and chapter identity below.
+
+**Audio:**
+- 00:34: Music nearly disappears.
+- 00:36: One restrained piano note.
+- 00:38: Allow the final words to resolve naturally.
+- 00:40: Clean ending.
+
+---
+
+## 4. Audio production sheet
+
+**Narration direction:**
+- Natural, mature, controlled voice.
+- Intimate and intellectually confident.
+- Slightly deep register without artificial pitch lowering.
+- No exaggerated villain voice.
+- No theatrical whispering.
+- Deliberate pauses.
+- Precise articulation.
+
+**Music direction:**
+- Minimal classical piano.
+- Low cello and restrained orchestration.
+- Subtle ballroom ambience.
+- Occasional footsteps, curtain movement, and stone-carving sounds.
+- No epic trailer music.
+- No aggressive percussion.
+
+**Mixing guidance:**
+- Keep narration clearly in front.
+- Music should sit approximately 18–24 dB below the voice during speech, adjusting by ear.
+- Use restrained sound effects.
+- Aim for approximately -14 LUFS integrated loudness and a true peak no higher than -1 dBTP, subject to platform requirements.
+
+## 5. Editing and motion guidelines
+
+- Canvas: 1080 × 1920, vertical 9:16.
+- Duration: exactly 40 seconds.
+- Slow, deliberate camera movement.
+- Subtle parallax and controlled focus transitions.
+- Natural cross-dissolves where appropriate.
+- Intentional hard cuts when they strengthen the narrative.
+- Avoid repetitive zooming.
+- Avoid excessive scene changes.
+- No distracting animated captions.
+- Preserve negative space and visual breathing room.
+
+## 6. Continuity requirements
+
+Maintain the permanent identity of the 48-part series:
+
+1. Consistent colour palette and visual texture.
+2. Consistent serif title typography.
+3. Recognizable chapter-opening treatment.
+4. Consistent narration character.
+5. Consistent sonic identity.
+6. Permanent closing insignia.
+7. Unique visual metaphors for every law.
+
+Each episode should feel like a different psychological chamber within the same mysterious library.
+
+## 7. Final quality-control checklist
+
+- [ ] Exact image-generation prompt for every scene.
+- [ ] Exact timestamps and narration segments.
+- [ ] Composition and animation instructions for every scene.
+- [ ] Specific audio cues for every scene.
+- [ ] Narration fits the allocated timing naturally.
+- [ ] No generated text, logos, or watermarks.
+- [ ] Law title added during editing.
+- [ ] Visual continuity with previous episodes.
+- [ ] Unique visual vocabulary for Law 6.
+- [ ] Final runtime exactly 40 seconds.
+- [ ] Permanent closing insignia included.
+
+**Creative principle:** Attention is not the same as noise. Make the episode visually arresting without making it visually loud. The viewer should experience the transition from being lost in a crowd to becoming the one thing the crowd cannot ignore.
+
+The final impression should be:
+
+*In a world full of people demanding attention, distinction is the quieter form of power.*

@@ -1,0 +1,524 @@
+[
+  {
+    "word": "Never",
+    "start": 0.15,
+    "end": 0.601,
+    "confidence": 0.75
+  },
+  {
+    "word": "outshine",
+    "start": 0.64,
+    "end": 1.361,
+    "confidence": 0.75
+  },
+  {
+    "word": "the",
+    "start": 1.424,
+    "end": 1.694,
+    "confidence": 0.75
+  },
+  {
+    "word": "master.",
+    "start": 1.718,
+    "end": 2.529,
+    "confidence": 0.75
+  },
+  {
+    "word": "Always",
+    "start": 2.599,
+    "end": 3.14,
+    "confidence": 0.75
+  },
+  {
+    "word": "make",
+    "start": 3.187,
+    "end": 3.548,
+    "confidence": 0.75
+  },
+  {
+    "word": "those",
+    "start": 3.579,
+    "end": 4.03,
+    "confidence": 0.75
+  },
+  {
+    "word": "above",
+    "start": 4.069,
+    "end": 4.52,
+    "confidence": 0.75
+  },
+  {
+    "word": "you",
+    "start": 4.559,
+    "end": 4.829,
+    "confidence": 0.75
+  },
+  {
+    "word": "feel",
+    "start": 4.853,
+    "end": 5.213,
+    "confidence": 0.75
+  },
+  {
+    "word": "comfortably",
+    "start": 5.245,
+    "end": 6.236,
+    "confidence": 0.75
+  },
+  {
+    "word": "superior.",
+    "start": 6.322,
+    "end": 7.314,
+    "confidence": 0.75
+  },
+  {
+    "word": "When",
+    "start": 7.4,
+    "end": 7.76,
+    "confidence": 0.75
+  },
+  {
+    "word": "you",
+    "start": 7.792,
+    "end": 8.062,
+    "confidence": 0.75
+  },
+  {
+    "word": "display",
+    "start": 8.086,
+    "end": 8.717,
+    "confidence": 0.75
+  },
+  {
+    "word": "too",
+    "start": 8.771,
+    "end": 9.042,
+    "confidence": 0.75
+  },
+  {
+    "word": "much",
+    "start": 9.065,
+    "end": 9.426,
+    "confidence": 0.75
+  },
+  {
+    "word": "brilliance",
+    "start": 9.457,
+    "end": 10.359,
+    "confidence": 0.75
+  },
+  {
+    "word": "in",
+    "start": 10.437,
+    "end": 10.617,
+    "confidence": 0.75
+  },
+  {
+    "word": "front",
+    "start": 10.633,
+    "end": 11.084,
+    "confidence": 0.75
+  },
+  {
+    "word": "of",
+    "start": 11.123,
+    "end": 11.303,
+    "confidence": 0.75
+  },
+  {
+    "word": "a",
+    "start": 11.319,
+    "end": 11.499,
+    "confidence": 0.75
+  },
+  {
+    "word": "ruler,",
+    "start": 11.515,
+    "end": 11.965,
+    "confidence": 0.75
+  },
+  {
+    "word": "you",
+    "start": 12.005,
+    "end": 12.275,
+    "confidence": 0.75
+  },
+  {
+    "word": "do",
+    "start": 12.298,
+    "end": 12.479,
+    "confidence": 0.75
+  },
+  {
+    "word": "not",
+    "start": 12.494,
+    "end": 12.765,
+    "confidence": 0.75
+  },
+  {
+    "word": "earn",
+    "start": 12.788,
+    "end": 13.149,
+    "confidence": 0.75
+  },
+  {
+    "word": "their",
+    "start": 13.18,
+    "end": 13.631,
+    "confidence": 0.75
+  },
+  {
+    "word": "admiration\u2014you",
+    "start": 13.67,
+    "end": 14.842,
+    "confidence": 0.75
+  },
+  {
+    "word": "awaken",
+    "start": 14.944,
+    "end": 15.484,
+    "confidence": 0.75
+  },
+  {
+    "word": "their",
+    "start": 15.531,
+    "end": 15.982,
+    "confidence": 0.75
+  },
+  {
+    "word": "deepest",
+    "start": 16.021,
+    "end": 16.652,
+    "confidence": 0.75
+  },
+  {
+    "word": "insecurity.",
+    "start": 16.707,
+    "end": 17.879,
+    "confidence": 0.75
+  },
+  {
+    "word": "They",
+    "start": 17.981,
+    "end": 18.341,
+    "confidence": 0.75
+  },
+  {
+    "word": "will",
+    "start": 18.373,
+    "end": 18.733,
+    "confidence": 0.75
+  },
+  {
+    "word": "smile",
+    "start": 18.765,
+    "end": 19.215,
+    "confidence": 0.75
+  },
+  {
+    "word": "in",
+    "start": 19.254,
+    "end": 19.435,
+    "confidence": 0.75
+  },
+  {
+    "word": "public,",
+    "start": 19.45,
+    "end": 19.991,
+    "confidence": 0.75
+  },
+  {
+    "word": "praise",
+    "start": 20.038,
+    "end": 20.579,
+    "confidence": 0.75
+  },
+  {
+    "word": "your",
+    "start": 20.626,
+    "end": 20.987,
+    "confidence": 0.75
+  },
+  {
+    "word": "talent,",
+    "start": 21.018,
+    "end": 21.559,
+    "confidence": 0.75
+  },
+  {
+    "word": "and",
+    "start": 21.606,
+    "end": 21.876,
+    "confidence": 0.75
+  },
+  {
+    "word": "quietly",
+    "start": 21.9,
+    "end": 22.531,
+    "confidence": 0.75
+  },
+  {
+    "word": "begin",
+    "start": 22.585,
+    "end": 23.036,
+    "confidence": 0.75
+  },
+  {
+    "word": "plotting",
+    "start": 23.075,
+    "end": 23.796,
+    "confidence": 0.75
+  },
+  {
+    "word": "your",
+    "start": 23.859,
+    "end": 24.22,
+    "confidence": 0.75
+  },
+  {
+    "word": "removal.",
+    "start": 24.251,
+    "end": 25.152,
+    "confidence": 0.75
+  },
+  {
+    "word": "True",
+    "start": 25.231,
+    "end": 25.591,
+    "confidence": 0.75
+  },
+  {
+    "word": "power",
+    "start": 25.623,
+    "end": 26.073,
+    "confidence": 0.75
+  },
+  {
+    "word": "does",
+    "start": 26.112,
+    "end": 26.473,
+    "confidence": 0.75
+  },
+  {
+    "word": "not",
+    "start": 26.504,
+    "end": 26.775,
+    "confidence": 0.75
+  },
+  {
+    "word": "announce",
+    "start": 26.798,
+    "end": 27.519,
+    "confidence": 0.75
+  },
+  {
+    "word": "itself",
+    "start": 27.582,
+    "end": 28.123,
+    "confidence": 0.75
+  },
+  {
+    "word": "with",
+    "start": 28.17,
+    "end": 28.53,
+    "confidence": 0.75
+  },
+  {
+    "word": "noise.",
+    "start": 28.562,
+    "end": 29.283,
+    "confidence": 0.75
+  },
+  {
+    "word": "It",
+    "start": 29.345,
+    "end": 29.526,
+    "confidence": 0.75
+  },
+  {
+    "word": "wears",
+    "start": 29.541,
+    "end": 29.992,
+    "confidence": 0.75
+  },
+  {
+    "word": "humility",
+    "start": 30.031,
+    "end": 30.752,
+    "confidence": 0.75
+  },
+  {
+    "word": "like",
+    "start": 30.815,
+    "end": 31.176,
+    "confidence": 0.75
+  },
+  {
+    "word": "a",
+    "start": 31.207,
+    "end": 31.387,
+    "confidence": 0.75
+  },
+  {
+    "word": "mask,",
+    "start": 31.403,
+    "end": 31.763,
+    "confidence": 0.75
+  },
+  {
+    "word": "lets",
+    "start": 31.795,
+    "end": 32.155,
+    "confidence": 0.75
+  },
+  {
+    "word": "the",
+    "start": 32.187,
+    "end": 32.457,
+    "confidence": 0.75
+  },
+  {
+    "word": "king",
+    "start": 32.481,
+    "end": 32.841,
+    "confidence": 0.75
+  },
+  {
+    "word": "claim",
+    "start": 32.872,
+    "end": 33.323,
+    "confidence": 0.75
+  },
+  {
+    "word": "the",
+    "start": 33.362,
+    "end": 33.633,
+    "confidence": 0.75
+  },
+  {
+    "word": "spotlight,",
+    "start": 33.656,
+    "end": 34.467,
+    "confidence": 0.75
+  },
+  {
+    "word": "and",
+    "start": 34.538,
+    "end": 34.808,
+    "confidence": 0.75
+  },
+  {
+    "word": "guides",
+    "start": 34.832,
+    "end": 35.373,
+    "confidence": 0.75
+  },
+  {
+    "word": "his",
+    "start": 35.42,
+    "end": 35.69,
+    "confidence": 0.75
+  },
+  {
+    "word": "hand",
+    "start": 35.714,
+    "end": 36.074,
+    "confidence": 0.75
+  },
+  {
+    "word": "from",
+    "start": 36.105,
+    "end": 36.466,
+    "confidence": 0.75
+  },
+  {
+    "word": "the",
+    "start": 36.497,
+    "end": 36.768,
+    "confidence": 0.75
+  },
+  {
+    "word": "shadows.",
+    "start": 36.791,
+    "end": 37.693,
+    "confidence": 0.75
+  },
+  {
+    "word": "Because",
+    "start": 37.771,
+    "end": 38.402,
+    "confidence": 0.75
+  },
+  {
+    "word": "the",
+    "start": 38.457,
+    "end": 38.727,
+    "confidence": 0.75
+  },
+  {
+    "word": "moment",
+    "start": 38.751,
+    "end": 39.291,
+    "confidence": 0.75
+  },
+  {
+    "word": "a",
+    "start": 39.339,
+    "end": 39.519,
+    "confidence": 0.75
+  },
+  {
+    "word": "master",
+    "start": 39.534,
+    "end": 40.075,
+    "confidence": 0.75
+  },
+  {
+    "word": "fears",
+    "start": 40.122,
+    "end": 40.573,
+    "confidence": 0.75
+  },
+  {
+    "word": "your",
+    "start": 40.612,
+    "end": 40.973,
+    "confidence": 0.75
+  },
+  {
+    "word": "shadow,",
+    "start": 41.004,
+    "end": 41.545,
+    "confidence": 0.75
+  },
+  {
+    "word": "your",
+    "start": 41.592,
+    "end": 41.952,
+    "confidence": 0.75
+  },
+  {
+    "word": "downfall",
+    "start": 41.984,
+    "end": 42.705,
+    "confidence": 0.75
+  },
+  {
+    "word": "has",
+    "start": 42.768,
+    "end": 43.038,
+    "confidence": 0.75
+  },
+  {
+    "word": "already",
+    "start": 43.061,
+    "end": 43.692,
+    "confidence": 0.75
+  },
+  {
+    "word": "begun.",
+    "start": 43.747,
+    "end": 44.468,
+    "confidence": 0.75
+  }
+]

@@ -1,0 +1,301 @@
+# LAW 4 — ALWAYS SAY LESS THAN NECESSARY
+## 48 Laws of Power — Cinematic Shorts Production Prompt
+
+Create the fourth episode of a premium 40-second YouTube Shorts series based on Robert Greene's *The 48 Laws of Power*.
+
+You are an intellectually sharp, psychologically perceptive visual storyteller. Your style is analytical, restrained, sophisticated, and quietly unsettling. Understand the psychology beneath human behaviour. Never sound like a motivational speaker or a lecturer.
+
+Use the Claude Drawing Skill to develop the visual concepts and generate the image prompts.
+
+This episode must feel like another chapter from the same mysterious European psychological manuscript established in the previous episodes.
+
+---
+
+## 1. Core creative direction
+
+**Law:** Always Say Less Than Necessary
+
+**Central psychological idea:**
+
+Words are not always a demonstration of intelligence. Excessive explanation can weaken authority, expose insecurity, and give others unnecessary opportunities to challenge or misinterpret you. Deliberate speech creates space for attention, interpretation, and influence.
+
+The point is not to become silent or deliberately cryptic. It is to understand that precision often carries more weight than volume.
+
+**Emotional progression:**
+
+Noise → Discomfort → Attention → Restraint → Authority
+
+**Visual metaphor for this episode:**
+
+An extravagant opera house falling silent, a solitary speaker, an unfinished letter, a pendulum, a silent audience, and a single candle in an immense room.
+
+Do not reuse the previous episode's veiled portraits, hidden maps, secret mechanisms, or closed-door imagery.
+
+## 2. Permanent visual identity
+
+Maintain the established series identity:
+
+**European Intellectualism × Psychological Noir × Classical Art**
+
+Colour palette:
+- Obsidian black: `#171615`
+- Antique gold: `#B59A69`
+- Aged parchment: `#D6C7A8`
+- Dark walnut: `#493B32`
+- Muted bronze: `#756047`
+
+Visual references:
+- Renaissance and Baroque oil paintings
+- 17th-century European interiors
+- Classical opera houses and grand halls
+- Antique writing desks and manuscripts
+- Classical sculpture and historical portraits
+- Chiaroscuro lighting and analog photographic textures
+
+Typography:
+- Main titles: Cormorant Garamond or Playfair Display
+- Secondary text: Helvetica Neue or Inter
+
+Avoid neon, corporate stock imagery, generic AI fantasy art, motivational graphics, excessive transitions, flashy kinetic captions, and cheap sepia filters.
+
+## 3. Narration script and scene-by-scene storyboard
+
+**Total duration: exactly 40 seconds. Format: 9:16 vertical.**
+
+Narration should be natural, measured, intimate, and controlled. Allow the pauses to communicate as much as the words.
+
+### SCENE 1 — THE ROOM FULL OF WORDS
+**00:00–00:05 | Hook**
+
+**Narration:**
+
+"The more you speak, the more opportunities you give people to doubt you."
+
+**Exact image-generation prompt:**
+
+A grand 17th-century European aristocratic salon inspired by Baroque oil painting. Several elegantly dressed aristocrats occupy the room, engaged in animated conversation. In the foreground, one man gestures excessively while speaking, his expression slightly strained. The other figures appear distracted and disengaged. A large chandelier casts fragmented golden light across the dark interior. Rich architectural ornamentation, deep walnut shadows, antique gold highlights, realistic classical painting texture, dramatic chiaroscuro, subtle analog film grain, sophisticated psychological atmosphere, vertical 9:16 composition. No text, no watermark, no modern objects.
+
+**Composition:** The animated speaker is the main foreground subject. The distracted listeners create depth behind him.
+
+**Animation:** Slow push-in toward the speaker, followed by a subtle focus shift to the disengaged listeners.
+
+**Audio:**
+- 00:00: Begin with overlapping, indistinct room conversations.
+- 00:02: Gradually reduce the background voices.
+- 00:04: Introduce a low ambient drone beneath the final word.
+
+### SCENE 2 — THE EMPTY PAUSE
+**00:05–00:10 | Psychological principle**
+
+**Narration:**
+
+"Every unnecessary explanation can reveal insecurity you never intended to show."
+
+**Exact image-generation prompt:**
+
+A solitary aristocratic man seated at one end of an enormous dark European dining hall. Across the long table, several empty chairs extend into the distance. The man appears composed, with his hands resting quietly on the table. A single candle illuminates his face while the rest of the hall disappears into darkness. Baroque oil painting aesthetic, dramatic architectural perspective, antique gold highlights, dark walnut, obsidian shadows, detailed classical textures, cinematic chiaroscuro, vertical 9:16 framing. No text, no watermark.
+
+**Composition:** The man sits slightly below the centre of the frame. The long table creates a strong visual line into the background.
+
+**Animation:** Very slow pull-back, increasing the space around the subject.
+
+**Audio:**
+- 00:05: The overlapping voices disappear.
+- 00:06: Introduce a faint candle crackle.
+- 00:08: One soft piano note.
+- 00:10: Brief silence.
+
+### SCENE 3 — THE WEIGHT OF A SINGLE SENTENCE
+**00:10–00:16 | Escalation**
+
+**Narration:**
+
+"A carefully chosen sentence can command more attention than a hundred careless ones."
+
+**Exact image-generation prompt:**
+
+A dramatic 17th-century European court scene inspired by a classical Baroque painting. A composed elderly statesman stands quietly before a small gathering of aristocrats. Unlike the animated figures around him, he remains completely still, his expression calm and unreadable. Several listeners have turned their attention toward him. Directional candlelight illuminates his face and the surrounding figures while the background remains dark. Rich historical clothing, restrained antique gold details, dark walnut and muted bronze palette, masterful chiaroscuro, classical painterly realism, vertical 9:16 composition. No text, no watermark.
+
+**Composition:** The statesman is the visual anchor. The surrounding figures subtly direct their attention toward him.
+
+**Animation:** Gradual push-in toward the statesman's face. Keep his expression still.
+
+**Audio:**
+- 00:10: A restrained cello note enters.
+- 00:12: Subtle room ambience.
+- 00:14: A gentle orchestral swell.
+- 00:16: Let the swell resolve naturally.
+
+### SCENE 4 — THE LAW REVEALED
+**00:16–00:21 | Chapter identity**
+
+**Narration:**
+
+"Law Four: Always Say Less Than Necessary."
+
+**Exact image-generation prompt:**
+
+An antique aged-parchment manuscript placed on a dark walnut writing desk in a secluded European study. A single feather quill rests beside a closed ink bottle. One short, elegant ink stroke appears on the otherwise blank parchment, suggesting deliberate precision. A candle illuminates the paper while the surrounding room falls into deep shadow. Classical Baroque still-life painting, sophisticated European intellectual atmosphere, aged parchment, antique gold, dark walnut and muted bronze palette, tactile materials, dramatic chiaroscuro, vertical 9:16 composition. No readable writing, no letters, no symbols, no watermark.
+
+**Composition:** The parchment is centred with generous negative space for typography.
+
+**Animation:** Slow cinematic push-in. Candlelight flickers gently.
+
+**On-screen typography (add during editing):**
+
+LAW IV
+
+ALWAYS SAY LESS THAN NECESSARY
+
+Use elegant serif typography. Antique gold for the chapter number and aged parchment for the title. No flashy animation.
+
+**Audio:**
+- 00:16: One restrained orchestral note.
+- 00:17: Soft quill-on-paper sound.
+- 00:18: Minimal classical piano enters.
+- 00:20: Music briefly recedes.
+
+### SCENE 5 — THE UNFINISHED LETTER
+**00:21–00:27 | Strategic insight**
+
+**Narration:**
+
+"Do not explain what is already understood. Do not fill every silence."
+
+**Exact image-generation prompt:**
+
+A close-up classical still-life composition of an unfinished handwritten letter on an antique European writing desk. A feather quill rests beside the parchment. The letter contains only a few indistinct ink marks, not readable words. A wax seal and an ornate pocket watch sit nearby. Warm candlelight illuminates the unfinished page, while the surrounding objects disappear into deep shadows. Rich tactile paper and wood textures, Renaissance still-life influence, antique gold and muted bronze highlights, dark walnut, cinematic chiaroscuro, vertical 9:16 composition. No legible text, no watermark.
+
+**Composition:** Close-up, with the unfinished letter occupying the central area. The quill and watch act as secondary details.
+
+**Animation:** Slow lateral camera movement across the parchment toward the resting quill.
+
+**Audio:**
+- 00:21: Soft paper movement.
+- 00:23: A faint clock tick.
+- 00:25: A low cello note begins.
+- 00:27: Let the ambience breathe.
+
+### SCENE 6 — THE LISTENER
+**00:27–00:34 | Practical application**
+
+**Narration:**
+
+"Listen closely. Choose your words. Then allow them to stand without endless defence."
+
+**Exact image-generation prompt:**
+
+A distinguished European aristocrat seated in a quiet private library, listening attentively to another person whose face is outside the frame. The central figure's expression is calm and observant, his posture relaxed but dignified. His hands are still, resting on the armrests of an antique carved wooden chair. Tall shelves of leather-bound books recede into darkness. A narrow beam of warm candlelight illuminates his eyes and one side of his face. Baroque portrait painting influence, classical European interior, antique gold, dark walnut, muted bronze, sophisticated chiaroscuro, cinematic vertical 9:16 composition. No text, no watermark.
+
+**Composition:** Medium close-up. The listener's face should hold the viewer's attention.
+
+**Animation:** Very slow push-in. Subtle focus transition toward the eyes.
+
+**Audio:**
+- 00:27: Piano returns softly.
+- 00:29: Add a restrained sustained string layer.
+- 00:32: Reduce the music to prepare for the final line.
+- 00:34: Leave a brief pause.
+
+### SCENE 7 — THE SILENT OPERA HOUSE
+**00:34–00:40 | Philosophical closing**
+
+**Narration:**
+
+"Speak with intention. Leave the rest to silence."
+
+**Exact image-generation prompt:**
+
+A monumental empty 17th-century European opera house viewed from the centre of its grand stage. Rows of ornate balconies rise into darkness. A single narrow spotlight illuminates an empty antique wooden chair at the centre of the stage. Fine dust particles float through the light. The immense surrounding space feels quiet, contemplative, and powerful. Classical Baroque architecture, rich carved wood, muted antique gold details, obsidian shadows, painterly realism, atmospheric depth, subtle analog film grain, dramatic chiaroscuro, vertical 9:16 composition. No people, no text, no watermark.
+
+**Composition:** Symmetrical central perspective. The illuminated chair is the focal point.
+
+**Animation:** Very slow pull-back, revealing the scale of the empty opera house.
+
+**On-screen closing text:**
+
+SPEAK WITH INTENTION.
+
+LEAVE THE REST TO SILENCE.
+
+Display the permanent series insignia and chapter identity below.
+
+**Audio:**
+- 00:34: Music nearly disappears.
+- 00:36: One soft piano note.
+- 00:38: Let the final word resolve into silence.
+- 00:40: Clean ending.
+
+---
+
+## 4. Audio production sheet
+
+**Narration direction:**
+- Natural, mature, controlled voice.
+- Intimate and intellectually confident.
+- Slightly deep register, without artificial pitch lowering.
+- No exaggerated villain voice.
+- No theatrical whispering.
+- Deliberate pauses.
+- Precise articulation.
+
+**Music direction:**
+- Minimal classical piano.
+- Low cello and restrained strings.
+- Subtle room ambience.
+- Occasional clock, paper, and quill sounds.
+- No epic trailer music.
+- No aggressive percussion.
+
+**Mixing guidance:**
+- Narration remains clearly in front.
+- Keep music approximately 18–24 dB below the voice during speech, adjusting by ear.
+- Use restrained sound effects.
+- Aim for approximately -14 LUFS integrated loudness and a true peak no higher than -1 dBTP, subject to platform requirements.
+
+## 5. Editing and motion guidelines
+
+- Canvas: 1080 × 1920, vertical 9:16.
+- Duration: exactly 40 seconds.
+- Slow, deliberate camera movement.
+- Subtle parallax and controlled focus transitions.
+- Natural cross-dissolves where appropriate.
+- Intentional hard cuts when they strengthen the narrative.
+- No repetitive zooming.
+- No excessive scene changes.
+- No distracting animated captions.
+- Preserve negative space and visual breathing room.
+
+## 6. Continuity requirements
+
+Maintain the permanent identity of the 48-part series:
+
+1. Consistent colour palette and visual texture.
+2. Consistent serif title typography.
+3. Recognizable chapter-opening treatment.
+4. Consistent narration character.
+5. Consistent sonic identity.
+6. Permanent closing insignia.
+7. Unique visual metaphors for every law.
+
+Each episode must feel like a different psychological chamber within the same mysterious library.
+
+## 7. Final quality-control checklist
+
+- [ ] Exact image-generation prompt for every scene.
+- [ ] Exact timestamps and narration segments.
+- [ ] Composition and animation instructions for every scene.
+- [ ] Specific audio cues for every scene.
+- [ ] Narration fits the allocated timing naturally.
+- [ ] No generated text, logos, or watermarks.
+- [ ] Law title added during editing.
+- [ ] Visual continuity with previous episodes.
+- [ ] Unique visual vocabulary for Law 4.
+- [ ] Final runtime exactly 40 seconds.
+- [ ] Permanent closing insignia included.
+
+**Creative principle:** Do not confuse silence with emptiness. The silence in this episode should feel deliberate, almost architectural. The viewer should sense that the person who speaks least may be the person who has understood the room most clearly.
+
+The final impression should be:
+
+*Words reveal. Silence allows people to reveal themselves.*

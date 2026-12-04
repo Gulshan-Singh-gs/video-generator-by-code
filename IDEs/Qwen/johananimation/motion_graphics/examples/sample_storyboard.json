@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "video_id": "sample_demo",
+  "video_duration": 56.0,
+  "fps": 30,
+  "resolution": { "width": 1080, "height": 1920 },
+  "source_reference": "Demonstration narration covering concealment, anticipation, patience, and control.",
+  "source_terms": [
+    "Conceal Your Intentions", "Knowledge", "1998", "Publication",
+    "Obsidian Archive", "Source", "Heads", "Tails",
+    "Patience", "Control", "Reveal", "Silence", "A"
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_s01", "start": 0.0, "end": 8.0,
+      "purpose": "Open title", "emotional_intensity": 3,
+      "visual_elements": [
+        {
+          "element_id": "el_s01_000", "type": "section_title",
+          "template": "section_title", "content": "Conceal Your Intentions",
+          "start": 1.0, "duration": 3.0,
+          "animation": "fade_in", "layout": "center"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_s02", "start": 8.0, "end": 16.0,
+      "purpose": "Keyword emphasis", "emotional_intensity": 3,
+      "visual_elements": [
+        {
+          "element_id": "el_s02_000", "type": "keyword_emphasis",
+          "template": "keyword_emphasis", "content": "Knowledge",
+          "start": 9.0, "duration": 2.5,
+          "animation": "scale_in", "layout": "center"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_s03", "start": 16.0, "end": 24.0,
+      "purpose": "Date card", "emotional_intensity": 3,
+      "visual_elements": [
+        {
+          "element_id": "el_s03_000", "type": "historical_date",
+          "template": "historical_date",
+          "data": { "year": "1998", "label": "Publication" },
+          "start": 17.0, "duration": 4.0,
+          "animation": "fade_in", "layout": "lower_third",
+          "requires_grounding": true
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_s04", "start": 24.0, "end": 32.0,
+      "purpose": "Lower third", "emotional_intensity": 2,
+      "visual_elements": [
+        {
+          "element_id": "el_s04_000", "type": "lower_third",
+          "template": "lower_third",
+          "data": { "name": "Obsidian Archive", "role": "Source" },
+          "start": 25.0, "duration": 4.0,
+          "animation": "slide_up", "layout": "lower_third"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_s05", "start": 32.0, "end": 40.0,
+      "purpose": "Timeline", "emotional_intensity": 3,
+      "visual_elements": [
+        {
+          "element_id": "el_s05_000", "type": "timeline",
+          "template": "timeline",
+          "data": { "items": ["Heads", "Tails"] },
+          "start": 33.0, "duration": 5.0,
+          "animation": "line_draw", "layout": "center",
+          "requires_grounding": true
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_s06", "start": 40.0, "end": 48.0,
+      "purpose": "Infographic", "emotional_intensity": 3,
+      "visual_elements": [
+        {
+          "element_id": "el_s06_000", "type": "infographic",
+          "template": "infographic",
+          "data": { "bars": [
+            { "label": "Patience", "value": 80 },
+            { "label": "Control", "value": 65 }
+          ] },
+          "start": 41.0, "duration": 5.0,
+          "animation": "counter_reveal", "layout": "left_column",
+          "requires_grounding": true
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_s07", "start": 48.0, "end": 56.0,
+      "purpose": "Diagram", "emotional_intensity": 3,
+      "visual_elements": [
+        {
+          "element_id": "el_s07_000", "type": "diagram",
+          "template": "diagram",
+          "data": { "nodes": ["Reveal", "Silence"], "edges": [[0, 1]] },
+          "start": 49.0, "duration": 5.0,
+          "animation": "line_draw", "layout": "center",
+          "requires_grounding": true
+        }
+      ]
+    }
+  ]
+}
